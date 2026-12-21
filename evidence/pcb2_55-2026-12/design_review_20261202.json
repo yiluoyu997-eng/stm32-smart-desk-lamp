@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-02",
+  "scope": "Static release-file and actual supplied BOM review; no live board tests in this review.",
+  "bom_path": "[local path omitted]/BOM_DeskLamp_R55_DFU_PCB2_55_2026-11-28.xlsx",
+  "bom_sha256": "1ca67e811ebcc19cdbd49d430e14159f1e104af1468c2120de234fb0ab30dfbf",
+  "bom_groups": 31,
+  "component_count": 66,
+  "bom_vs_release_differences": [],
+  "schematic_pin_count": 250,
+  "pcb_matches_schematic": true,
+  "cam_connectivity_matches_schematic": true,
+  "critical_named_pin_checks": 66,
+  "isolated_pair_checks": 3,
+  "critical_pin_errors": [],
+  "archived_drc": {
+    "document": {
+      "itemType": "PCB",
+      "uuid": "ab311f3b57b15eb5",
+      "name": "PCB2_55",
+      "parentProjectUuid": "1fe22429106ff7b0924dcc5f2589b23eaf3f14bd5503dd04b149e1fe189b38cb",
+      "parentBoardName": "DeskLamp_R55_DFU"
+    },
+    "pours": 1,
+    "save": true,
+    "strict": [],
+    "ratlines": {
+      "items": [],
+      "hasMore": false,
+      "total": 0
+    },
+    "details": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1795713108682,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    }
+  },
+  "buck_5V_nominal": 4.992,
+  "buck_3V3_nominal": 3.318,
+  "usb_current_limit_nominal_A": 1.0,
+  "known_finding": "Y1 physical substitution: active YSO110TR vs passive crystal in design.",
+  "not_verified": [
+    "Actual fitted identities and values except MCU identity and Y1 evidence",
+    "12V buck under load, ripple and thermal behavior",
+    "LED MOSFET switching",
+    "External sensor and ESP interfaces",
+    "Cold-start/restart under full load"
+  ]
+}

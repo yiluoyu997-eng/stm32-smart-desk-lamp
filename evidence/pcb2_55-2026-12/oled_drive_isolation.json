@@ -1,0 +1,14 @@
+{
+  "peripheral_enabled": {
+    "SCL": 1,
+    "SDA": 0
+  },
+  "peripheral_disabled": {
+    "SCL": 1,
+    "SDA": 0
+  },
+  "both_pins_input_no_internal_pull": {
+    "SCL": 1,
+    "SDA": 0
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "probe_reported_voltage_V": 0.11715039577836411,
+  "error": "Target reference voltage too low; no SWD connection attempted"
+}

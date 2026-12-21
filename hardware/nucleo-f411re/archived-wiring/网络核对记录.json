@@ -1,0 +1,5761 @@
+[
+  {
+    "page": {
+      "Name": "01_F411_DEV_PINMAP",
+      "Uuid": "023a5d12fe2fc37f"
+    },
+    "saved": true,
+    "components": [
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "725a536b2f1a7340",
+        "componentType": "sheet",
+        "x": 0,
+        "y": 0,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "e67c607caf0d3fc3",
+          "name": "Drawing-Symbol_A4"
+        },
+        "symbol": {
+          "uuid": "d3d1b5731a9ea80f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Drawing-Symbol_A4"
+        },
+        "name": "",
+        "otherProperty": {
+          "Company": "嘉立创EDA",
+          "Drawed": "",
+          "Reviewed": "",
+          "Part Number": "",
+          "Version": "V1.0",
+          "Page Size": "A4",
+          "@Project Name": "台灯原理图",
+          "@Update Date": "2026-09-13",
+          "@Create Date": "2026-09-13",
+          "@Board Name": "",
+          "@Page Name": "01_F411_DEV_PINMAP",
+          "@Create Time": "14:30:37",
+          "@Page Count": "2",
+          "@Page No": "1",
+          "@Schematic Name": "NUCLEO_F411_DEV",
+          "@Update Time": "14:50:50",
+          "@Assembly Variant": "Basic",
+          "Border": "1",
+          "Title Block Position": "3",
+          "Size": "A4",
+          "Width": "1170",
+          "Height": "825",
+          "Region Start": "1",
+          "X Region Count": "6",
+          "Y Region Count": "4",
+          "Blade Width": "10",
+          "Color": "",
+          "Title Block": "1",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "ba22289ccddf8b26",
+        "componentType": "part",
+        "x": 450,
+        "y": 440,
+        "subPartName": "STM32F411RET6.1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": false,
+        "addIntoPcb": false,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "56db8fe6c876582b",
+          "name": "STM32F411RET6"
+        },
+        "symbol": {
+          "uuid": "3c09b1e90a4b52da",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "STM32F411RET6"
+        },
+        "footprint": {
+          "uuid": "4e00df55c675eb26",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "LQFP-64_L10.0-W10.0-P0.50-LS12.0-BL"
+        },
+        "designator": "U1",
+        "name": "STM32F411RET6 (NUCLEO logical map)",
+        "uniqueId": "",
+        "manufacturer": "ST(意法半导体)",
+        "manufacturerId": "STM32F411RET6",
+        "supplier": "LCSC",
+        "supplierId": "C94355",
+        "otherProperty": {
+          "LCSC Part Name": "",
+          "Supplier Footprint": "",
+          "JLCPCB Part Class": "",
+          "Datasheet": "",
+          "CPU Core": "",
+          "CPU Maximum Speed": "",
+          "Core Size": "",
+          "Program Storage Size": "",
+          "Program Memory Type": "",
+          "RAM Size": "",
+          "EEPROM": "",
+          "Number of I/O": "",
+          "ADC (Bit)": "",
+          "Oscillator Type": "",
+          "Voltage - Supply": "",
+          "Operating Temperature": "",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "591bcace5186c046",
+        "componentType": "netport",
+        "x": 225,
+        "y": 365,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VOICE_TX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "6d101f63c5388fbd",
+          "name": "Netport-OUT"
+        },
+        "symbol": {
+          "uuid": "b44f4e1cf48cb99d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-OUT"
+        },
+        "name": "VOICE_TX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-OUT"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "b7e03a1735f3fc9d",
+        "componentType": "netport",
+        "x": 675,
+        "y": 405,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "BLE_TX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "6d101f63c5388fbd",
+          "name": "Netport-OUT"
+        },
+        "symbol": {
+          "uuid": "b44f4e1cf48cb99d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-OUT"
+        },
+        "name": "BLE_TX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-OUT"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "94be8beafe12a146",
+        "componentType": "netport",
+        "x": 675,
+        "y": 445,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "PWM_WARM",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "6d101f63c5388fbd",
+          "name": "Netport-OUT"
+        },
+        "symbol": {
+          "uuid": "b44f4e1cf48cb99d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-OUT"
+        },
+        "name": "PWM_WARM",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-OUT"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "32e3f2bfe1495a22",
+        "componentType": "netport",
+        "x": 675,
+        "y": 455,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "RADAR_TX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "6d101f63c5388fbd",
+          "name": "Netport-OUT"
+        },
+        "symbol": {
+          "uuid": "b44f4e1cf48cb99d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-OUT"
+        },
+        "name": "RADAR_TX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-OUT"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "e043d5e2cf67d70d",
+        "componentType": "netport",
+        "x": 225,
+        "y": 665,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "PWM_COOL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "6d101f63c5388fbd",
+          "name": "Netport-OUT"
+        },
+        "symbol": {
+          "uuid": "b44f4e1cf48cb99d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-OUT"
+        },
+        "name": "PWM_COOL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-OUT"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "f24b97ce7af7c594",
+        "componentType": "netport",
+        "x": 225,
+        "y": 260,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VOICE_RX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "VOICE_RX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "50f3c91f4bccac4e",
+        "componentType": "netport",
+        "x": 675,
+        "y": 250,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "ENC_A",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "ENC_A",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "f7bb2bf05c8cb94a",
+        "componentType": "netport",
+        "x": 675,
+        "y": 235,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "ENC_B",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "ENC_B",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "edd6fb6575d2d429",
+        "componentType": "netport",
+        "x": 675,
+        "y": 220,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "ENC_SW",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "ENC_SW",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "7e17dc3e9aa239a7",
+        "componentType": "netport",
+        "x": 675,
+        "y": 205,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "RTC_INT",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "RTC_INT",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "9f9c2275a2c0ffdc",
+        "componentType": "netport",
+        "x": 675,
+        "y": 415,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "BLE_RX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "BLE_RX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "45d3dd8c0ba21b20",
+        "componentType": "netport",
+        "x": 675,
+        "y": 465,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "RADAR_RX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "RADAR_RX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "e2f033f6f7d8fd74",
+        "componentType": "netport",
+        "x": 225,
+        "y": 680,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "SWCLK",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "SWCLK",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "b5f29de2d0060c25",
+        "componentType": "netport",
+        "x": 675,
+        "y": 495,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "SWDIO",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "SWDIO",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "73d4911ea53d5d22",
+        "componentType": "netport",
+        "x": 225,
+        "y": 635,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SDA",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SDA",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "98257cc7a7448b40",
+        "componentType": "netport",
+        "x": 225,
+        "y": 650,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SCL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SCL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      }
+    ],
+    "netPorts": [
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "591bcace5186c046",
+        "componentType": "netport",
+        "x": 225,
+        "y": 365,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VOICE_TX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "6d101f63c5388fbd",
+          "name": "Netport-OUT"
+        },
+        "symbol": {
+          "uuid": "b44f4e1cf48cb99d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-OUT"
+        },
+        "name": "VOICE_TX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-OUT"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "b7e03a1735f3fc9d",
+        "componentType": "netport",
+        "x": 675,
+        "y": 405,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "BLE_TX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "6d101f63c5388fbd",
+          "name": "Netport-OUT"
+        },
+        "symbol": {
+          "uuid": "b44f4e1cf48cb99d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-OUT"
+        },
+        "name": "BLE_TX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-OUT"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "94be8beafe12a146",
+        "componentType": "netport",
+        "x": 675,
+        "y": 445,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "PWM_WARM",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "6d101f63c5388fbd",
+          "name": "Netport-OUT"
+        },
+        "symbol": {
+          "uuid": "b44f4e1cf48cb99d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-OUT"
+        },
+        "name": "PWM_WARM",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-OUT"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "32e3f2bfe1495a22",
+        "componentType": "netport",
+        "x": 675,
+        "y": 455,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "RADAR_TX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "6d101f63c5388fbd",
+          "name": "Netport-OUT"
+        },
+        "symbol": {
+          "uuid": "b44f4e1cf48cb99d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-OUT"
+        },
+        "name": "RADAR_TX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-OUT"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "e043d5e2cf67d70d",
+        "componentType": "netport",
+        "x": 225,
+        "y": 665,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "PWM_COOL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "6d101f63c5388fbd",
+          "name": "Netport-OUT"
+        },
+        "symbol": {
+          "uuid": "b44f4e1cf48cb99d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-OUT"
+        },
+        "name": "PWM_COOL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-OUT"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "f24b97ce7af7c594",
+        "componentType": "netport",
+        "x": 225,
+        "y": 260,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VOICE_RX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "VOICE_RX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "50f3c91f4bccac4e",
+        "componentType": "netport",
+        "x": 675,
+        "y": 250,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "ENC_A",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "ENC_A",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "f7bb2bf05c8cb94a",
+        "componentType": "netport",
+        "x": 675,
+        "y": 235,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "ENC_B",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "ENC_B",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "edd6fb6575d2d429",
+        "componentType": "netport",
+        "x": 675,
+        "y": 220,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "ENC_SW",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "ENC_SW",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "7e17dc3e9aa239a7",
+        "componentType": "netport",
+        "x": 675,
+        "y": 205,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "RTC_INT",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "RTC_INT",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "9f9c2275a2c0ffdc",
+        "componentType": "netport",
+        "x": 675,
+        "y": 415,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "BLE_RX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "BLE_RX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "45d3dd8c0ba21b20",
+        "componentType": "netport",
+        "x": 675,
+        "y": 465,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "RADAR_RX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "RADAR_RX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "e2f033f6f7d8fd74",
+        "componentType": "netport",
+        "x": 225,
+        "y": 680,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "SWCLK",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "a52abd182aa518f6",
+          "name": "Netport-IN"
+        },
+        "symbol": {
+          "uuid": "8db2832ac428713f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-IN"
+        },
+        "name": "SWCLK",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-IN"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "b5f29de2d0060c25",
+        "componentType": "netport",
+        "x": 675,
+        "y": 495,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "SWDIO",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "SWDIO",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "73d4911ea53d5d22",
+        "componentType": "netport",
+        "x": 225,
+        "y": 635,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SDA",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SDA",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "98257cc7a7448b40",
+        "componentType": "netport",
+        "x": 225,
+        "y": 650,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SCL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SCL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      }
+    ],
+    "wires": [
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          225,
+          365,
+          295,
+          365
+        ],
+        "net": "VOICE_TX",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "77cf082360580333"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          375,
+          260,
+          375,
+          285,
+          225,
+          260,
+          375,
+          260
+        ],
+        "net": "VOICE_RX",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "373ec2757edf9242"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          425,
+          250,
+          425,
+          285,
+          675,
+          250,
+          425,
+          250
+        ],
+        "net": "ENC_A",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "6e7c05e8e227cac0"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          435,
+          235,
+          435,
+          285,
+          675,
+          235,
+          435,
+          235
+        ],
+        "net": "ENC_B",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "aae9e399d15a2254"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          465,
+          220,
+          465,
+          285,
+          675,
+          220,
+          465,
+          220
+        ],
+        "net": "ENC_SW",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "d692544d6a2e6bd7"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          475,
+          205,
+          475,
+          285,
+          675,
+          205,
+          475,
+          205
+        ],
+        "net": "RTC_INT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "925a64936391cd7c"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          675,
+          405,
+          605,
+          405
+        ],
+        "net": "BLE_TX",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "12daa50ffac8ac3c"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          675,
+          415,
+          605,
+          415
+        ],
+        "net": "BLE_RX",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "6d0fe7009557d227"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          675,
+          445,
+          605,
+          445
+        ],
+        "net": "PWM_WARM",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "8f6dfad2f1836b19"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          675,
+          455,
+          605,
+          455
+        ],
+        "net": "RADAR_TX",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "550f8d487a96c89a"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          675,
+          465,
+          605,
+          465
+        ],
+        "net": "RADAR_RX",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "bfa37598c529f06c"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          675,
+          495,
+          605,
+          495
+        ],
+        "net": "SWDIO",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "ccfe98adf6739f34"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          395,
+          635,
+          395,
+          595,
+          225,
+          635,
+          395,
+          635
+        ],
+        "net": "I2C_SDA",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "259d13df52cdd0bd"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          405,
+          650,
+          405,
+          595,
+          225,
+          650,
+          405,
+          650
+        ],
+        "net": "I2C_SCL",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "608d570c9cf7bda4"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          435,
+          665,
+          435,
+          595,
+          225,
+          665,
+          435,
+          665
+        ],
+        "net": "PWM_COOL",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "8b4002b8a3411b61"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          525,
+          680,
+          525,
+          595,
+          225,
+          680,
+          525,
+          680
+        ],
+        "net": "SWCLK",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "99121f19766c501e"
+      }
+    ],
+    "texts": [
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 80,
+        "y": 95,
+        "content": "NUCLEO-F411RE 实验接线 / MCU 逻辑引脚映射",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 16,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "3a284aa9275812c8"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 80,
+        "y": 120,
+        "content": "本页用于开发板接线，不用于直接制作裸芯片 PCB。供电、时钟、复位和 VCAP 已由 NUCLEO 板载电路完成。",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 10,
+        "bold": false,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "0a9101993c532b77"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 80,
+        "y": 145,
+        "content": "PA2/PA3 默认连接板载 ST-LINK 虚拟串口；接入语音模块前必须按 UM1724 处理焊桥，避免接收端冲突。",
+        "rotation": 0,
+        "textColor": "#C00000",
+        "fontName": null,
+        "fontSize": 10,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "3105b8bfc798f0e8"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 760,
+        "y": 245,
+        "content": "接口分配",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 12,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "b00f2ab254070a3f"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 760,
+        "y": 270,
+        "content": "USART1  PA9/PA10  LD2410C",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": null,
+        "bold": null,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "f1f08b74139d5fe1"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 760,
+        "y": 290,
+        "content": "USART6  PC6/PC7   BLE",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": null,
+        "bold": null,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "532622e75f910531"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 760,
+        "y": 310,
+        "content": "USART2  PA2/PA3   VOICE",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": null,
+        "bold": null,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "01e370e50d29290a"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 760,
+        "y": 330,
+        "content": "I2C1    PB8/PB9   BH1750 + SHT30 + OLED + DS3231",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": null,
+        "bold": null,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "571e84a0bf6a19f2"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 760,
+        "y": 350,
+        "content": "PWM     PA8/PB6   WARM + COOL",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": null,
+        "bold": null,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "46f337085fa1a952"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 760,
+        "y": 370,
+        "content": "ENC     PA6/PA7/PB0",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": null,
+        "bold": null,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "2002037d6e40a444"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 760,
+        "y": 390,
+        "content": "RTC INT PB1",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": null,
+        "bold": null,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "73d58acd64e2abb2"
+      }
+    ],
+    "componentPins": [
+      {
+        "primitiveId": "ba22289ccddf8b26",
+        "designator": "U1",
+        "name": "STM32F411RET6 (NUCLEO logical map)",
+        "pins": [
+          {
+            "pinNumber": "1",
+            "pinName": "VBAT",
+            "x": 295,
+            "y": 515
+          },
+          {
+            "pinNumber": "2",
+            "pinName": "PC13",
+            "x": 295,
+            "y": 505
+          },
+          {
+            "pinNumber": "3",
+            "pinName": "PC14-OSC32_IN",
+            "x": 295,
+            "y": 495
+          },
+          {
+            "pinNumber": "4",
+            "pinName": "PC15_OSC32_OUT",
+            "x": 295,
+            "y": 485
+          },
+          {
+            "pinNumber": "5",
+            "pinName": "PH0_OSC_IN",
+            "x": 295,
+            "y": 475
+          },
+          {
+            "pinNumber": "6",
+            "pinName": "PH1_OSC_OUT",
+            "x": 295,
+            "y": 465
+          },
+          {
+            "pinNumber": "7",
+            "pinName": "NRST",
+            "x": 295,
+            "y": 455
+          },
+          {
+            "pinNumber": "8",
+            "pinName": "PC0",
+            "x": 295,
+            "y": 445
+          },
+          {
+            "pinNumber": "9",
+            "pinName": "PC1",
+            "x": 295,
+            "y": 435
+          },
+          {
+            "pinNumber": "10",
+            "pinName": "PC2",
+            "x": 295,
+            "y": 425
+          },
+          {
+            "pinNumber": "11",
+            "pinName": "PC3",
+            "x": 295,
+            "y": 415
+          },
+          {
+            "pinNumber": "12",
+            "pinName": "VSSA/VREF-",
+            "x": 295,
+            "y": 405
+          },
+          {
+            "pinNumber": "13",
+            "pinName": "VDDA/VREF+",
+            "x": 295,
+            "y": 395
+          },
+          {
+            "pinNumber": "14",
+            "pinName": "PA0",
+            "x": 295,
+            "y": 385
+          },
+          {
+            "pinNumber": "15",
+            "pinName": "PA1",
+            "x": 295,
+            "y": 375
+          },
+          {
+            "pinNumber": "16",
+            "pinName": "PA2",
+            "x": 295,
+            "y": 365
+          },
+          {
+            "pinNumber": "17",
+            "pinName": "PA3",
+            "x": 375,
+            "y": 285
+          },
+          {
+            "pinNumber": "18",
+            "pinName": "VSS",
+            "x": 385,
+            "y": 285
+          },
+          {
+            "pinNumber": "19",
+            "pinName": "VDD",
+            "x": 395,
+            "y": 285
+          },
+          {
+            "pinNumber": "20",
+            "pinName": "PA4",
+            "x": 405,
+            "y": 285
+          },
+          {
+            "pinNumber": "21",
+            "pinName": "PA5",
+            "x": 415,
+            "y": 285
+          },
+          {
+            "pinNumber": "22",
+            "pinName": "PA6",
+            "x": 425,
+            "y": 285
+          },
+          {
+            "pinNumber": "23",
+            "pinName": "PA7",
+            "x": 435,
+            "y": 285
+          },
+          {
+            "pinNumber": "24",
+            "pinName": "PC4",
+            "x": 445,
+            "y": 285
+          },
+          {
+            "pinNumber": "25",
+            "pinName": "PC5",
+            "x": 455,
+            "y": 285
+          },
+          {
+            "pinNumber": "26",
+            "pinName": "PB0",
+            "x": 465,
+            "y": 285
+          },
+          {
+            "pinNumber": "27",
+            "pinName": "PB1",
+            "x": 475,
+            "y": 285
+          },
+          {
+            "pinNumber": "28",
+            "pinName": "PB2",
+            "x": 485,
+            "y": 285
+          },
+          {
+            "pinNumber": "29",
+            "pinName": "PB10",
+            "x": 495,
+            "y": 285
+          },
+          {
+            "pinNumber": "30",
+            "pinName": "VCAP_1",
+            "x": 505,
+            "y": 285
+          },
+          {
+            "pinNumber": "31",
+            "pinName": "VSS",
+            "x": 515,
+            "y": 285
+          },
+          {
+            "pinNumber": "32",
+            "pinName": "VDD",
+            "x": 525,
+            "y": 285
+          },
+          {
+            "pinNumber": "33",
+            "pinName": "PB12",
+            "x": 605,
+            "y": 365
+          },
+          {
+            "pinNumber": "34",
+            "pinName": "PB13",
+            "x": 605,
+            "y": 375
+          },
+          {
+            "pinNumber": "35",
+            "pinName": "PB14",
+            "x": 605,
+            "y": 385
+          },
+          {
+            "pinNumber": "36",
+            "pinName": "PB15",
+            "x": 605,
+            "y": 395
+          },
+          {
+            "pinNumber": "37",
+            "pinName": "PC6",
+            "x": 605,
+            "y": 405
+          },
+          {
+            "pinNumber": "38",
+            "pinName": "PC7",
+            "x": 605,
+            "y": 415
+          },
+          {
+            "pinNumber": "39",
+            "pinName": "PC8",
+            "x": 605,
+            "y": 425
+          },
+          {
+            "pinNumber": "40",
+            "pinName": "PC9",
+            "x": 605,
+            "y": 435
+          },
+          {
+            "pinNumber": "41",
+            "pinName": "PA8",
+            "x": 605,
+            "y": 445
+          },
+          {
+            "pinNumber": "42",
+            "pinName": "PA9",
+            "x": 605,
+            "y": 455
+          },
+          {
+            "pinNumber": "43",
+            "pinName": "PA10",
+            "x": 605,
+            "y": 465
+          },
+          {
+            "pinNumber": "44",
+            "pinName": "PA11",
+            "x": 605,
+            "y": 475
+          },
+          {
+            "pinNumber": "45",
+            "pinName": "PA12",
+            "x": 605,
+            "y": 485
+          },
+          {
+            "pinNumber": "46",
+            "pinName": "PA13",
+            "x": 605,
+            "y": 495
+          },
+          {
+            "pinNumber": "47",
+            "pinName": "VSS",
+            "x": 605,
+            "y": 505
+          },
+          {
+            "pinNumber": "48",
+            "pinName": "VDD",
+            "x": 605,
+            "y": 515
+          },
+          {
+            "pinNumber": "49",
+            "pinName": "PA14",
+            "x": 525,
+            "y": 595
+          },
+          {
+            "pinNumber": "50",
+            "pinName": "PA15",
+            "x": 515,
+            "y": 595
+          },
+          {
+            "pinNumber": "51",
+            "pinName": "PC10",
+            "x": 505,
+            "y": 595
+          },
+          {
+            "pinNumber": "52",
+            "pinName": "PC11",
+            "x": 495,
+            "y": 595
+          },
+          {
+            "pinNumber": "53",
+            "pinName": "PC12",
+            "x": 485,
+            "y": 595
+          },
+          {
+            "pinNumber": "54",
+            "pinName": "PD2",
+            "x": 475,
+            "y": 595
+          },
+          {
+            "pinNumber": "55",
+            "pinName": "PB3",
+            "x": 465,
+            "y": 595
+          },
+          {
+            "pinNumber": "56",
+            "pinName": "PB4",
+            "x": 455,
+            "y": 595
+          },
+          {
+            "pinNumber": "57",
+            "pinName": "PB5",
+            "x": 445,
+            "y": 595
+          },
+          {
+            "pinNumber": "58",
+            "pinName": "PB6",
+            "x": 435,
+            "y": 595
+          },
+          {
+            "pinNumber": "59",
+            "pinName": "PB7",
+            "x": 425,
+            "y": 595
+          },
+          {
+            "pinNumber": "60",
+            "pinName": "BOOT0",
+            "x": 415,
+            "y": 595
+          },
+          {
+            "pinNumber": "61",
+            "pinName": "PB8",
+            "x": 405,
+            "y": 595
+          },
+          {
+            "pinNumber": "62",
+            "pinName": "PB9",
+            "x": 395,
+            "y": 595
+          },
+          {
+            "pinNumber": "63",
+            "pinName": "VSS",
+            "x": 385,
+            "y": 595
+          },
+          {
+            "pinNumber": "64",
+            "pinName": "VDD",
+            "x": 375,
+            "y": 595
+          }
+        ]
+      }
+    ],
+    "drc": [
+      {
+        "type": "warn",
+        "count": 7
+      }
+    ]
+  },
+  {
+    "page": {
+      "Name": "02_MODULE_INTERFACES",
+      "Uuid": "bb58210fb4b1ee4b"
+    },
+    "saved": true,
+    "components": [
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "8f3dbd8bcc73e1bb",
+        "componentType": "sheet",
+        "x": 0,
+        "y": 0,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "e67c607caf0d3fc3",
+          "name": "Drawing-Symbol_A4"
+        },
+        "symbol": {
+          "uuid": "d3d1b5731a9ea80f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Drawing-Symbol_A4"
+        },
+        "name": "",
+        "otherProperty": {
+          "Company": "嘉立创EDA",
+          "Drawed": "",
+          "Reviewed": "",
+          "Part Number": "",
+          "Version": "V1.0",
+          "Page Size": "A4",
+          "@Project Name": "台灯原理图",
+          "@Update Date": "2026-09-13",
+          "@Create Date": "2026-09-13",
+          "@Board Name": "",
+          "@Page Name": "02_MODULE_INTERFACES",
+          "@Create Time": "14:33:37",
+          "@Page Count": "2",
+          "@Page No": "2",
+          "@Schematic Name": "NUCLEO_F411_DEV",
+          "@Update Time": "19:28:29",
+          "@Assembly Variant": "Basic",
+          "Border": "1",
+          "Title Block Position": "3",
+          "Size": "A4",
+          "Width": "1170",
+          "Height": "825",
+          "Region Start": "1",
+          "X Region Count": "6",
+          "Y Region Count": "4",
+          "Blade Width": "10",
+          "Color": "",
+          "Title Block": "1",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "cabe62a87c399ddb",
+        "componentType": "part",
+        "x": 220,
+        "y": 250,
+        "subPartName": "PZ254V-11-04P.1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": false,
+        "addIntoPcb": false,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b2efdadd91fc3a8b",
+          "name": "HDR-M_2.54_1x4P"
+        },
+        "symbol": {
+          "uuid": "3e17c361d370694e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "PZ254V-11-04P"
+        },
+        "footprint": {
+          "uuid": "cc96e224b6446841",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_4P-P2.54-V-M"
+        },
+        "designator": "J1",
+        "name": "LD2410C",
+        "uniqueId": "",
+        "manufacturer": "",
+        "manufacturerId": "",
+        "supplier": "",
+        "supplierId": "C492403",
+        "otherProperty": {
+          "Supplier Footprint": "",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "4bcea37639ef322f",
+        "componentType": "part",
+        "x": 500,
+        "y": 250,
+        "subPartName": "PZ254V-11-04P.1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": false,
+        "addIntoPcb": false,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b2efdadd91fc3a8b",
+          "name": "HDR-M_2.54_1x4P"
+        },
+        "symbol": {
+          "uuid": "3e17c361d370694e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "PZ254V-11-04P"
+        },
+        "footprint": {
+          "uuid": "cc96e224b6446841",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_4P-P2.54-V-M"
+        },
+        "designator": "J2",
+        "name": "BH1750",
+        "uniqueId": "",
+        "manufacturer": "",
+        "manufacturerId": "",
+        "supplier": "",
+        "supplierId": "C492403",
+        "otherProperty": {
+          "Supplier Footprint": "",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "ff30b326c576b88f",
+        "componentType": "part",
+        "x": 780,
+        "y": 250,
+        "subPartName": "PZ254V-11-04P.1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": false,
+        "addIntoPcb": false,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b2efdadd91fc3a8b",
+          "name": "HDR-M_2.54_1x4P"
+        },
+        "symbol": {
+          "uuid": "3e17c361d370694e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "PZ254V-11-04P"
+        },
+        "footprint": {
+          "uuid": "cc96e224b6446841",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_4P-P2.54-V-M"
+        },
+        "designator": "J3",
+        "name": "BLE",
+        "uniqueId": "",
+        "manufacturer": "",
+        "manufacturerId": "",
+        "supplier": "",
+        "supplierId": "C492403",
+        "otherProperty": {
+          "Supplier Footprint": "",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "26df47c579ac348b",
+        "componentType": "part",
+        "x": 220,
+        "y": 450,
+        "subPartName": "PZ254V-11-04P.1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": false,
+        "addIntoPcb": false,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b2efdadd91fc3a8b",
+          "name": "HDR-M_2.54_1x4P"
+        },
+        "symbol": {
+          "uuid": "3e17c361d370694e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "PZ254V-11-04P"
+        },
+        "footprint": {
+          "uuid": "cc96e224b6446841",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_4P-P2.54-V-M"
+        },
+        "designator": "J4",
+        "name": "VOICE",
+        "uniqueId": "",
+        "manufacturer": "",
+        "manufacturerId": "",
+        "supplier": "",
+        "supplierId": "C492403",
+        "otherProperty": {
+          "Supplier Footprint": "",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "1b8196fcceb4181a",
+        "componentType": "part",
+        "x": 500,
+        "y": 450,
+        "subPartName": "PZ254V-11-04P.1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": false,
+        "addIntoPcb": false,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b2efdadd91fc3a8b",
+          "name": "HDR-M_2.54_1x4P"
+        },
+        "symbol": {
+          "uuid": "3e17c361d370694e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "PZ254V-11-04P"
+        },
+        "footprint": {
+          "uuid": "cc96e224b6446841",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_4P-P2.54-V-M"
+        },
+        "designator": "J5",
+        "name": "OLED_SSD1306",
+        "uniqueId": "",
+        "manufacturer": "",
+        "manufacturerId": "",
+        "supplier": "",
+        "supplierId": "C492403",
+        "otherProperty": {
+          "Supplier Footprint": "",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "f840f68c67a4e37b",
+        "componentType": "netport",
+        "x": 200,
+        "y": 265,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+5V",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+5V",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "68b5e99144d5917c",
+        "componentType": "netport",
+        "x": 200,
+        "y": 255,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "e36e2a831df0cadb",
+        "componentType": "netport",
+        "x": 200,
+        "y": 245,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "RADAR_TX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "RADAR_TX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "2e3dc806535e3f83",
+        "componentType": "netport",
+        "x": 200,
+        "y": 235,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "RADAR_RX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "RADAR_RX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "615d0871d0311e7e",
+        "componentType": "netport",
+        "x": 480,
+        "y": 265,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+3V3",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "4e960535c31a6b57",
+        "componentType": "netport",
+        "x": 480,
+        "y": 255,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "2d9f1a41c0551ef8",
+        "componentType": "netport",
+        "x": 480,
+        "y": 245,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SCL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SCL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "0b9e94c8c67d1bf1",
+        "componentType": "netport",
+        "x": 480,
+        "y": 235,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SDA",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SDA",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "dc8f1964b0108e89",
+        "componentType": "netport",
+        "x": 760,
+        "y": 265,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+3V3",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "1249915f5a693016",
+        "componentType": "netport",
+        "x": 760,
+        "y": 255,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "1c1ad65f53cb2f2f",
+        "componentType": "netport",
+        "x": 760,
+        "y": 245,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "BLE_TX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "BLE_TX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "54a363998a165576",
+        "componentType": "netport",
+        "x": 760,
+        "y": 235,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "BLE_RX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "BLE_RX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "cfff8de6acc0e525",
+        "componentType": "netport",
+        "x": 200,
+        "y": 465,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+5V",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+5V",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "f3a67de46a9b6e9f",
+        "componentType": "netport",
+        "x": 200,
+        "y": 455,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "59a90881c911d273",
+        "componentType": "netport",
+        "x": 200,
+        "y": 445,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VOICE_TX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "VOICE_TX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "aedfc3b28b63ea34",
+        "componentType": "netport",
+        "x": 200,
+        "y": 435,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VOICE_RX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "VOICE_RX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "cccda92bd1101ed6",
+        "componentType": "netport",
+        "x": 480,
+        "y": 465,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+3V3",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "83afef58d059cac8",
+        "componentType": "netport",
+        "x": 480,
+        "y": 455,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "8bfa1fc30dce878d",
+        "componentType": "netport",
+        "x": 480,
+        "y": 445,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SCL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SCL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "b845c5cbb8c4028e",
+        "componentType": "netport",
+        "x": 480,
+        "y": 435,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SDA",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SDA",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "7960937890949302",
+        "componentType": "netport",
+        "x": 760,
+        "y": 470,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+3V3",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "fa0b304cecefa057",
+        "componentType": "netport",
+        "x": 760,
+        "y": 460,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "a15981dc7db60656",
+        "componentType": "netport",
+        "x": 760,
+        "y": 450,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SCL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SCL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "035edcd600463383",
+        "componentType": "netport",
+        "x": 760,
+        "y": 440,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SDA",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SDA",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "351576b43e2b0ab5",
+        "componentType": "netport",
+        "x": 760,
+        "y": 430,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "RTC_INT",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "RTC_INT",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "b1830a1896560bb8",
+        "componentType": "netport",
+        "x": 200,
+        "y": 670,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+3V3",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "aed9103ef8a8c298",
+        "componentType": "netport",
+        "x": 200,
+        "y": 660,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "22f15088db93fea0",
+        "componentType": "netport",
+        "x": 200,
+        "y": 650,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "ENC_A",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "ENC_A",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "35b693da68289e6a",
+        "componentType": "netport",
+        "x": 200,
+        "y": 640,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "ENC_B",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "ENC_B",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "5e58bf04b46daa71",
+        "componentType": "netport",
+        "x": 200,
+        "y": 630,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "ENC_SW",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "ENC_SW",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "3bec439208c495d6",
+        "componentType": "netport",
+        "x": 500,
+        "y": 675,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+12V_SYS",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+12V_SYS",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "116cef33662e54d5",
+        "componentType": "netport",
+        "x": 500,
+        "y": 665,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "9b7dcc790ad4ab03",
+        "componentType": "netport",
+        "x": 500,
+        "y": 655,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "PWM_WARM",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "PWM_WARM",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "7a378534b65a2295",
+        "componentType": "netport",
+        "x": 500,
+        "y": 645,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "PWM_COOL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "PWM_COOL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "7721f311a43a78ed",
+        "componentType": "netport",
+        "x": 500,
+        "y": 635,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "LED_WARM_K",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "LED_WARM_K",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "a786ec20a2409d1c",
+        "componentType": "netport",
+        "x": 500,
+        "y": 625,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "LED_COOL_K",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "LED_COOL_K",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "f6bf799bda977d53",
+        "componentType": "part",
+        "x": 780,
+        "y": 450,
+        "subPartName": "MTP125-1105S1.1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": false,
+        "addIntoPcb": false,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "2d61458954cc0cf8",
+          "name": "HDR-M_2.54_1x5P"
+        },
+        "symbol": {
+          "uuid": "35a246a23701fa9d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "MTP125-1105S1"
+        },
+        "footprint": {
+          "uuid": "cf6e33c7a21a0a10",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_5P-P2.54-V-M"
+        },
+        "designator": "J6",
+        "name": "DS3231",
+        "uniqueId": "",
+        "manufacturer": "",
+        "manufacturerId": "",
+        "supplier": "",
+        "supplierId": "C358687",
+        "otherProperty": {
+          "Supplier Footprint": "",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "7e279965fbb43301",
+        "componentType": "part",
+        "x": 220,
+        "y": 650,
+        "subPartName": "MTP125-1105S1.1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": false,
+        "addIntoPcb": false,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "2d61458954cc0cf8",
+          "name": "HDR-M_2.54_1x5P"
+        },
+        "symbol": {
+          "uuid": "35a246a23701fa9d",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "MTP125-1105S1"
+        },
+        "footprint": {
+          "uuid": "cf6e33c7a21a0a10",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_5P-P2.54-V-M"
+        },
+        "designator": "J7",
+        "name": "ROTARY_ENCODER",
+        "uniqueId": "",
+        "manufacturer": "",
+        "manufacturerId": "",
+        "supplier": "",
+        "supplierId": "C358687",
+        "otherProperty": {
+          "Supplier Footprint": "",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "edfbf418df98109b",
+        "componentType": "part",
+        "x": 520,
+        "y": 650,
+        "subPartName": "Header-Male-2.54_1x6.1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": false,
+        "addIntoPcb": false,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "82ddb019311e5b78",
+          "name": "HDR-M_2.54_1x6P"
+        },
+        "symbol": {
+          "uuid": "1107ec7cf4f04ca7",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Header-Male-2.54_1x6"
+        },
+        "footprint": {
+          "uuid": "194b856475894c38",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_6P-P2.54-V-M-1"
+        },
+        "designator": "J8",
+        "name": "DUAL_LED_DRIVER",
+        "uniqueId": "",
+        "manufacturer": "",
+        "manufacturerId": "",
+        "supplier": "",
+        "supplierId": "C37208",
+        "otherProperty": {
+          "Supplier Footprint": "",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "c3dc070d80d4bb5b",
+        "componentType": "part",
+        "x": 780,
+        "y": 650,
+        "subPartName": "PZ254V-11-04P.1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": false,
+        "addIntoPcb": false,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b2efdadd91fc3a8b",
+          "name": "HDR-M_2.54_1x4P"
+        },
+        "symbol": {
+          "uuid": "3e17c361d370694e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "PZ254V-11-04P"
+        },
+        "footprint": {
+          "uuid": "cc96e224b6446841",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_4P-P2.54-V-M"
+        },
+        "designator": "J9",
+        "name": "SHT30",
+        "uniqueId": "",
+        "manufacturer": "",
+        "manufacturerId": "",
+        "supplier": "",
+        "supplierId": "C492403",
+        "otherProperty": {
+          "Supplier Footprint": "",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "5a88d7ae98935250",
+        "componentType": "netport",
+        "x": 760,
+        "y": 665,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+3V3",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "94042bb1d3e482d5",
+        "componentType": "netport",
+        "x": 760,
+        "y": 655,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "e1b27cdf25b1a8d3",
+        "componentType": "netport",
+        "x": 760,
+        "y": 645,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SCL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SCL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "a1f90db9482d4845",
+        "componentType": "netport",
+        "x": 760,
+        "y": 635,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SDA",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SDA",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      }
+    ],
+    "netPorts": [
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "f840f68c67a4e37b",
+        "componentType": "netport",
+        "x": 200,
+        "y": 265,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+5V",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+5V",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "68b5e99144d5917c",
+        "componentType": "netport",
+        "x": 200,
+        "y": 255,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "e36e2a831df0cadb",
+        "componentType": "netport",
+        "x": 200,
+        "y": 245,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "RADAR_TX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "RADAR_TX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "2e3dc806535e3f83",
+        "componentType": "netport",
+        "x": 200,
+        "y": 235,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "RADAR_RX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "RADAR_RX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "615d0871d0311e7e",
+        "componentType": "netport",
+        "x": 480,
+        "y": 265,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+3V3",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "4e960535c31a6b57",
+        "componentType": "netport",
+        "x": 480,
+        "y": 255,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "2d9f1a41c0551ef8",
+        "componentType": "netport",
+        "x": 480,
+        "y": 245,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SCL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SCL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "0b9e94c8c67d1bf1",
+        "componentType": "netport",
+        "x": 480,
+        "y": 235,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SDA",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SDA",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "dc8f1964b0108e89",
+        "componentType": "netport",
+        "x": 760,
+        "y": 265,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+3V3",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "1249915f5a693016",
+        "componentType": "netport",
+        "x": 760,
+        "y": 255,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "1c1ad65f53cb2f2f",
+        "componentType": "netport",
+        "x": 760,
+        "y": 245,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "BLE_TX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "BLE_TX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "54a363998a165576",
+        "componentType": "netport",
+        "x": 760,
+        "y": 235,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "BLE_RX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "BLE_RX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "cfff8de6acc0e525",
+        "componentType": "netport",
+        "x": 200,
+        "y": 465,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+5V",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+5V",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "f3a67de46a9b6e9f",
+        "componentType": "netport",
+        "x": 200,
+        "y": 455,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "59a90881c911d273",
+        "componentType": "netport",
+        "x": 200,
+        "y": 445,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VOICE_TX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "VOICE_TX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "aedfc3b28b63ea34",
+        "componentType": "netport",
+        "x": 200,
+        "y": 435,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "VOICE_RX",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "VOICE_RX",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "cccda92bd1101ed6",
+        "componentType": "netport",
+        "x": 480,
+        "y": 465,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+3V3",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "83afef58d059cac8",
+        "componentType": "netport",
+        "x": 480,
+        "y": 455,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "8bfa1fc30dce878d",
+        "componentType": "netport",
+        "x": 480,
+        "y": 445,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SCL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SCL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "b845c5cbb8c4028e",
+        "componentType": "netport",
+        "x": 480,
+        "y": 435,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SDA",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SDA",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "7960937890949302",
+        "componentType": "netport",
+        "x": 760,
+        "y": 470,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+3V3",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "fa0b304cecefa057",
+        "componentType": "netport",
+        "x": 760,
+        "y": 460,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "a15981dc7db60656",
+        "componentType": "netport",
+        "x": 760,
+        "y": 450,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SCL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SCL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "035edcd600463383",
+        "componentType": "netport",
+        "x": 760,
+        "y": 440,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SDA",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SDA",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "351576b43e2b0ab5",
+        "componentType": "netport",
+        "x": 760,
+        "y": 430,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "RTC_INT",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "RTC_INT",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "b1830a1896560bb8",
+        "componentType": "netport",
+        "x": 200,
+        "y": 670,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+3V3",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "aed9103ef8a8c298",
+        "componentType": "netport",
+        "x": 200,
+        "y": 660,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "22f15088db93fea0",
+        "componentType": "netport",
+        "x": 200,
+        "y": 650,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "ENC_A",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "ENC_A",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "35b693da68289e6a",
+        "componentType": "netport",
+        "x": 200,
+        "y": 640,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "ENC_B",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "ENC_B",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "5e58bf04b46daa71",
+        "componentType": "netport",
+        "x": 200,
+        "y": 630,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "ENC_SW",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "ENC_SW",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "3bec439208c495d6",
+        "componentType": "netport",
+        "x": 500,
+        "y": 675,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+12V_SYS",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+12V_SYS",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "116cef33662e54d5",
+        "componentType": "netport",
+        "x": 500,
+        "y": 665,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "9b7dcc790ad4ab03",
+        "componentType": "netport",
+        "x": 500,
+        "y": 655,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "PWM_WARM",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "PWM_WARM",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "7a378534b65a2295",
+        "componentType": "netport",
+        "x": 500,
+        "y": 645,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "PWM_COOL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "PWM_COOL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "7721f311a43a78ed",
+        "componentType": "netport",
+        "x": 500,
+        "y": 635,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "LED_WARM_K",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "LED_WARM_K",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "a786ec20a2409d1c",
+        "componentType": "netport",
+        "x": 500,
+        "y": 625,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "LED_COOL_K",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "LED_COOL_K",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "5a88d7ae98935250",
+        "componentType": "netport",
+        "x": 760,
+        "y": 665,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "+3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "+3V3",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "94042bb1d3e482d5",
+        "componentType": "netport",
+        "x": 760,
+        "y": 655,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "GND",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "GND",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "e1b27cdf25b1a8d3",
+        "componentType": "netport",
+        "x": 760,
+        "y": 645,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SCL",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SCL",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "a1f90db9482d4845",
+        "componentType": "netport",
+        "x": 760,
+        "y": 635,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 180,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "I2C_SDA",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b633c5aca3a21556",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "a5c7d4c4992f819a",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "I2C_SDA",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      }
+    ],
+    "wires": [
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          265,
+          200,
+          265
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "fcd7f6b11c8eaad4"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          255,
+          200,
+          255
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "2c7372d9e44cb769"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          245,
+          200,
+          245
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "ae9fe49bd7bdea2d"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          235,
+          200,
+          235
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "c31e44bec0427535"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          480,
+          265,
+          480,
+          265
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "5f141d023a80bf4d"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          480,
+          255,
+          480,
+          255
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "e679c80e1d587d1f"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          480,
+          245,
+          480,
+          245
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "b76b687905c60691"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          480,
+          235,
+          480,
+          235
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "02c29a0a1d7c476e"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          265,
+          760,
+          265
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "615476fc67084f04"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          255,
+          760,
+          255
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "fd67de5d5e4ee592"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          245,
+          760,
+          245
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "01cd313c4c176b0c"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          235,
+          760,
+          235
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "f8f89cc39c2d609a"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          465,
+          200,
+          465
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "2902980f40b7b3c1"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          455,
+          200,
+          455
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "7327d195359a3fea"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          445,
+          200,
+          445
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "582d925295096714"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          435,
+          200,
+          435
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "0a34b0a020fed86f"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          480,
+          465,
+          480,
+          465
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "f0769633c33fe77b"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          480,
+          455,
+          480,
+          455
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "725e253f592af120"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          480,
+          445,
+          480,
+          445
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "305bc4036f66fdce"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          480,
+          435,
+          480,
+          435
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "95e9effa5938b742"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          470,
+          760,
+          470
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "d6e26fdab9f89828"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          460,
+          760,
+          460
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "df449b5bc2f8cd8e"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          450,
+          760,
+          450
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "b467fb8cb81327a8"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          440,
+          760,
+          440
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "1420adfd1436063d"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          430,
+          760,
+          430
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "4ff00e0a9d44ad88"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          670,
+          200,
+          670
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "7f0ade4c4f577fd0"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          660,
+          200,
+          660
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "3c8966914d5464c7"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          650,
+          200,
+          650
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "5771fd0cc2bd54d5"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          640,
+          200,
+          640
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "c03d96c88bf2a6d2"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          200,
+          630,
+          200,
+          630
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "90ba9815624cfbe5"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          500,
+          675,
+          500,
+          675
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "59eaeb58cfd9b2b3"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          500,
+          665,
+          500,
+          665
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "cc052b36ed2102d1"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          500,
+          655,
+          500,
+          655
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "a3fe8faad0919ab7"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          500,
+          645,
+          500,
+          645
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "a684e5721be2c97e"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          500,
+          635,
+          500,
+          635
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "81c60e1269fb0d8b"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          500,
+          625,
+          500,
+          625
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "4bc474c579b83598"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          665,
+          760,
+          665
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "109c2136e0d72efd"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          655,
+          760,
+          655
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "9b5c11bac923d59e"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          645,
+          760,
+          645
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "0288c08d7d371f78"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          760,
+          635,
+          760,
+          635
+        ],
+        "net": "",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "8cd8b800854c16a4"
+      }
+    ],
+    "texts": [
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 80,
+        "y": 80,
+        "content": "NUCLEO-F411RE 外接模块接口图",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 16,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "763bc13abe02b325"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 80,
+        "y": 105,
+        "content": "所有 TX/RX 均以 STM32 为方向；实际模块供电和引脚顺序在购买后复核。",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 10,
+        "bold": false,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "9295308e83b8ec33"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 175,
+        "y": 205,
+        "content": "LD2410C / UART1",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 11,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "e5508ccb5a66472a"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 455,
+        "y": 205,
+        "content": "BH1750 / I2C1",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 11,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "891ea37f23347c4c"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 735,
+        "y": 205,
+        "content": "BLE / UART6",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 11,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "20e9daad35e6f6ba"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 175,
+        "y": 405,
+        "content": "VOICE / UART2",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 11,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "5f15796344407dae"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 455,
+        "y": 405,
+        "content": "OLED SSD1306 / I2C1",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 11,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "d00382f874a65667"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 735,
+        "y": 405,
+        "content": "DS3231 / I2C1 + INT",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 11,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "43164cfb6d5fe8e7"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 175,
+        "y": 595,
+        "content": "ROTARY ENCODER",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 11,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "fb9c15a6d4c47ae1"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 465,
+        "y": 585,
+        "content": "DUAL MOSFET / LED",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 11,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "8a4ed100630264fa"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 80,
+        "y": 130,
+        "content": "暖光与冷光各一路 PWM；灯板额定电流确认后再冻结 MOSFET 和保险丝。",
+        "rotation": 0,
+        "textColor": "#C00000",
+        "fontName": null,
+        "fontSize": 10,
+        "bold": true,
+        "italic": null,
+        "underLine": null,
+        "alignMode": 6,
+        "primitiveId": "bc4aa9ccccc05a27"
+      },
+      {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 735,
+        "y": 595,
+        "content": "SHT30 / I2C1",
+        "rotation": 0,
+        "textColor": null,
+        "fontName": null,
+        "fontSize": 11,
+        "bold": false,
+        "italic": false,
+        "underLine": false,
+        "alignMode": 6,
+        "primitiveId": "76e513604ea7fb8e"
+      }
+    ],
+    "componentPins": [
+      {
+        "primitiveId": "cabe62a87c399ddb",
+        "designator": "J1",
+        "name": "LD2410C",
+        "pins": [
+          {
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 200,
+            "y": 265
+          },
+          {
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 200,
+            "y": 255
+          },
+          {
+            "pinNumber": "3",
+            "pinName": "3",
+            "x": 200,
+            "y": 245
+          },
+          {
+            "pinNumber": "4",
+            "pinName": "4",
+            "x": 200,
+            "y": 235
+          }
+        ]
+      },
+      {
+        "primitiveId": "4bcea37639ef322f",
+        "designator": "J2",
+        "name": "BH1750",
+        "pins": [
+          {
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 480,
+            "y": 265
+          },
+          {
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 480,
+            "y": 255
+          },
+          {
+            "pinNumber": "3",
+            "pinName": "3",
+            "x": 480,
+            "y": 245
+          },
+          {
+            "pinNumber": "4",
+            "pinName": "4",
+            "x": 480,
+            "y": 235
+          }
+        ]
+      },
+      {
+        "primitiveId": "ff30b326c576b88f",
+        "designator": "J3",
+        "name": "BLE",
+        "pins": [
+          {
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 760,
+            "y": 265
+          },
+          {
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 760,
+            "y": 255
+          },
+          {
+            "pinNumber": "3",
+            "pinName": "3",
+            "x": 760,
+            "y": 245
+          },
+          {
+            "pinNumber": "4",
+            "pinName": "4",
+            "x": 760,
+            "y": 235
+          }
+        ]
+      },
+      {
+        "primitiveId": "26df47c579ac348b",
+        "designator": "J4",
+        "name": "VOICE",
+        "pins": [
+          {
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 200,
+            "y": 465
+          },
+          {
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 200,
+            "y": 455
+          },
+          {
+            "pinNumber": "3",
+            "pinName": "3",
+            "x": 200,
+            "y": 445
+          },
+          {
+            "pinNumber": "4",
+            "pinName": "4",
+            "x": 200,
+            "y": 435
+          }
+        ]
+      },
+      {
+        "primitiveId": "1b8196fcceb4181a",
+        "designator": "J5",
+        "name": "OLED_SSD1306",
+        "pins": [
+          {
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 480,
+            "y": 465
+          },
+          {
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 480,
+            "y": 455
+          },
+          {
+            "pinNumber": "3",
+            "pinName": "3",
+            "x": 480,
+            "y": 445
+          },
+          {
+            "pinNumber": "4",
+            "pinName": "4",
+            "x": 480,
+            "y": 435
+          }
+        ]
+      },
+      {
+        "primitiveId": "f6bf799bda977d53",
+        "designator": "J6",
+        "name": "DS3231",
+        "pins": [
+          {
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 760,
+            "y": 470
+          },
+          {
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 760,
+            "y": 460
+          },
+          {
+            "pinNumber": "3",
+            "pinName": "3",
+            "x": 760,
+            "y": 450
+          },
+          {
+            "pinNumber": "4",
+            "pinName": "4",
+            "x": 760,
+            "y": 440
+          },
+          {
+            "pinNumber": "5",
+            "pinName": "5",
+            "x": 760,
+            "y": 430
+          }
+        ]
+      },
+      {
+        "primitiveId": "7e279965fbb43301",
+        "designator": "J7",
+        "name": "ROTARY_ENCODER",
+        "pins": [
+          {
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 200,
+            "y": 670
+          },
+          {
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 200,
+            "y": 660
+          },
+          {
+            "pinNumber": "3",
+            "pinName": "3",
+            "x": 200,
+            "y": 650
+          },
+          {
+            "pinNumber": "4",
+            "pinName": "4",
+            "x": 200,
+            "y": 640
+          },
+          {
+            "pinNumber": "5",
+            "pinName": "5",
+            "x": 200,
+            "y": 630
+          }
+        ]
+      },
+      {
+        "primitiveId": "edfbf418df98109b",
+        "designator": "J8",
+        "name": "DUAL_LED_DRIVER",
+        "pins": [
+          {
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 500,
+            "y": 675
+          },
+          {
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 500,
+            "y": 665
+          },
+          {
+            "pinNumber": "3",
+            "pinName": "3",
+            "x": 500,
+            "y": 655
+          },
+          {
+            "pinNumber": "4",
+            "pinName": "4",
+            "x": 500,
+            "y": 645
+          },
+          {
+            "pinNumber": "5",
+            "pinName": "5",
+            "x": 500,
+            "y": 635
+          },
+          {
+            "pinNumber": "6",
+            "pinName": "6",
+            "x": 500,
+            "y": 625
+          }
+        ]
+      },
+      {
+        "primitiveId": "c3dc070d80d4bb5b",
+        "designator": "J9",
+        "name": "SHT30",
+        "pins": [
+          {
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 760,
+            "y": 665
+          },
+          {
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 760,
+            "y": 655
+          },
+          {
+            "pinNumber": "3",
+            "pinName": "3",
+            "x": 760,
+            "y": 645
+          },
+          {
+            "pinNumber": "4",
+            "pinName": "4",
+            "x": 760,
+            "y": 635
+          }
+        ]
+      }
+    ],
+    "drc": [
+      {
+        "type": "warn",
+        "count": 7
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+# Keep current text readable and platform-independent.
+* text=auto eol=lf
+*.cmd text eol=crlf
+
+# Archived inputs have published SHA-256 values: preserve their exact bytes.
+hardware/** -text
+docs/history/** -text
+evidence/pcb2_55-2026-12/** -text
+firmware/pcb2_55/diagnostics/** -text
+data/templates/** -text
+
+# Native and media files are not line-oriented text.
+*.epro2 binary
+*.zip binary
+*.pdf binary
+*.xlsx binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.webp binary

@@ -1,0 +1,24 @@
+{
+  "time": "2026-12-02 21:10:31",
+  "voltage_V": 3.2437994722955144,
+  "dhcsr_before": "0x3010000",
+  "core": {
+    "pc": "0x1fff2816",
+    "lr": "0x1fff27f7",
+    "sp": "0x20002de8",
+    "msp": "0x20002de8",
+    "xpsr": "0x21000000",
+    "cfbp": "0x0"
+  },
+  "memory": {
+    "vtor": "0x1fff0000",
+    "cfsr": "0x0",
+    "hfsr": "0x0",
+    "rcc_csr": "0xe000000",
+    "ram_v0": "0x0",
+    "ram_v1": "0x0",
+    "status_magic": "0x444f8df",
+    "status_version": "0x7c968c1"
+  },
+  "resumed": true
+}

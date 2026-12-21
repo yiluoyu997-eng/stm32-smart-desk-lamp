@@ -1,0 +1,9 @@
+{
+  "checkedPins": 192,
+  "mismatchCount": 0,
+  "mismatches": [],
+  "drc": {
+    "type": "warn",
+    "count": 8
+  }
+}

@@ -1,0 +1,28 @@
+test_breathing_is_deterministic (test_alarm.AlarmEngineTests.test_breathing_is_deterministic) ... ok
+test_one_shot_and_daily_alarm_only_trigger_once (test_alarm.AlarmEngineTests.test_one_shot_and_daily_alarm_only_trigger_once) ... ok
+test_software_off_policy (test_alarm.AlarmEngineTests.test_software_off_policy) ... ok
+test_alarm_restores_auto_and_rechecks_environment (test_alarm.ControllerAlarmTests.test_alarm_restores_auto_and_rechecks_environment) ... ok
+test_button_acknowledges_without_executing_normal_action (test_alarm.ControllerAlarmTests.test_button_acknowledges_without_executing_normal_action) ... ok
+test_automatic_decisions_and_hysteresis (test_controller.ControllerModeTests.test_automatic_decisions_and_hysteresis) ... ok
+test_manual_brightness_clamps_and_ignores_sensors (test_controller.ControllerModeTests.test_manual_brightness_clamps_and_ignores_sensors) ... ok
+test_new_controller_is_software_off (test_controller.ControllerModeTests.test_new_controller_is_software_off) ... ok
+test_return_to_auto_rechecks_sensors (test_controller.ControllerModeTests.test_return_to_auto_rechecks_sensors) ... ok
+test_time_cannot_go_backwards (test_controller.ControllerModeTests.test_time_cannot_go_backwards) ... ok
+test_bh1750_fault_freezes_then_recovers (test_controller.FaultTests.test_bh1750_fault_freezes_then_recovers) ... ok
+test_double_fault_still_allows_manual_and_power_off (test_controller.FaultTests.test_double_fault_still_allows_manual_and_power_off) ... ok
+test_invalid_frame_resets_radar_recovery (test_controller.FaultTests.test_invalid_frame_resets_radar_recovery) ... ok
+test_radar_fault_freezes_vacancy_and_requires_three_frames (test_controller.FaultTests.test_radar_fault_freezes_vacancy_and_requires_three_frames) ... ok
+test_dimmer_uses_elapsed_virtual_time (test_controller.VacancyAndDimmingTests.test_dimmer_uses_elapsed_virtual_time) ... ok
+test_vacancy_delay_then_shutdown_and_return_cancels (test_controller.VacancyAndDimmingTests.test_vacancy_delay_then_shutdown_and_return_cancels) ... ok
+test_fade_out_can_cross_below_bmin (test_dimmer.DimmerTests.test_fade_out_can_cross_below_bmin) ... ok
+test_moves_toward_target_without_overshoot (test_dimmer.DimmerTests.test_moves_toward_target_without_overshoot) ... ok
+test_rejects_invalid_time_and_rate (test_dimmer.DimmerTests.test_rejects_invalid_time_and_rate) ... ok
+test_accepts_explicit_software_test_defaults (test_model.LampConfigTests.test_accepts_explicit_software_test_defaults) ... ok
+test_rejects_reversed_hysteresis_thresholds (test_model.LampConfigTests.test_rejects_reversed_hysteresis_thresholds) ... ok
+test_rejects_zero_minimum_visible_brightness (test_model.LampConfigTests.test_rejects_zero_minimum_visible_brightness) ... ok
+test_virtual_timeline_covers_fault_delay_shutdown_and_alarm (test_scenario.IntegratedScenarioTests.test_virtual_timeline_covers_fault_delay_shutdown_and_alarm) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.001s
+
+OK

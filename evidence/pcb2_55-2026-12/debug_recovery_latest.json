@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-02 21:12:24",
+  "operation": "recover from interrupted RAM load with software system reset; no Flash or option-byte writes",
+  "uid": [
+    "0x23004d",
+    "0x34375117",
+    "0x34363836"
+  ],
+  "dhcsr_before": "0x3010000",
+  "error": "TransferFaultError: Memory transfer fault (read) @ 0xe000edf0-0xe000edf3"
+}

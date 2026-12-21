@@ -1,0 +1,34 @@
+{
+  "test": "OLED disconnected, MCU pins remain inputs",
+  "gpio_b_mode": "0x280",
+  "gpio_b_pupd": "0x100",
+  "samples": [
+    {
+      "SCL_PB8": 1,
+      "SDA_PB9": 1
+    },
+    {
+      "SCL_PB8": 1,
+      "SDA_PB9": 1
+    },
+    {
+      "SCL_PB8": 1,
+      "SDA_PB9": 1
+    }
+  ],
+  "core_state": "State.RUNNING",
+  "firmware_status": [
+    1429427249,
+    1,
+    3,
+    2757,
+    1091551809,
+    268461105,
+    512,
+    234881024,
+    0,
+    98947,
+    0,
+    0
+  ]
+}

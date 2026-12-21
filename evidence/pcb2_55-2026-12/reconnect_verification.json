@@ -1,0 +1,53 @@
+{
+  "cpuid": "0x410fc241",
+  "device_id": "0x10006431",
+  "flash_kb": 512,
+  "flash_matches_selftest": true,
+  "snapshots": [
+    {
+      "magic": 1429427249,
+      "version": 1,
+      "stage": 3,
+      "milliseconds": 120325,
+      "cpuid": 1091551809,
+      "device_id": 268461105,
+      "flash_kb": 512,
+      "reset_flags": 503316480,
+      "hse_ready": 0,
+      "rcc_cr": 98947,
+      "rcc_cfgr": 0,
+      "fault": 0,
+      "state": "State.RUNNING"
+    },
+    {
+      "magic": 1429427249,
+      "version": 1,
+      "stage": 3,
+      "milliseconds": 122333,
+      "cpuid": 1091551809,
+      "device_id": 268461105,
+      "flash_kb": 512,
+      "reset_flags": 503316480,
+      "hse_ready": 0,
+      "rcc_cr": 98947,
+      "rcc_cfgr": 0,
+      "fault": 0,
+      "state": "State.RUNNING"
+    },
+    {
+      "magic": 1429427249,
+      "version": 1,
+      "stage": 3,
+      "milliseconds": 124341,
+      "cpuid": 1091551809,
+      "device_id": 268461105,
+      "flash_kb": 512,
+      "reset_flags": 503316480,
+      "hse_ready": 0,
+      "rcc_cr": 98947,
+      "rcc_cfgr": 0,
+      "fault": 0,
+      "state": "State.RUNNING"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+LR_FLASH 0x08000000 0x80000 {
+    ER_FLASH 0x08000000 0x80000 {
+        selftest.o (RESET, +First)
+        .ANY (+RO)
+    }
+    RW_RAM 0x20000100 0x1FF00 {
+        .ANY (+RW +ZI)
+    }
+}

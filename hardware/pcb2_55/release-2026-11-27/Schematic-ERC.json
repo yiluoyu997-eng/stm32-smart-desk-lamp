@@ -1,0 +1,170 @@
+[
+  {
+    "erc": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "e446bf420a00d04a",
+            "sheet": "74c88b37301073d8",
+            "name": "U5($1I3)"
+          },
+          {
+            "primitiveId": "034112c65e580b33",
+            "sheet": "74c88b37301073d8",
+            "name": "Y1($1I4)"
+          },
+          {
+            "primitiveId": "4e022de75e09dfac",
+            "sheet": "74c88b37301073d8",
+            "name": "SW2($1I7)"
+          },
+          {
+            "primitiveId": "b39c2de6636ac1d2",
+            "sheet": "f9c969e28133d21e",
+            "name": "SW1($2I14)"
+          },
+          {
+            "primitiveId": "3b6aed4f3e8020a5",
+            "sheet": "f9c969e28133d21e",
+            "name": "U3($2I38)"
+          },
+          {
+            "primitiveId": "bc8cdb9ce4c174c4",
+            "sheet": "f9c969e28133d21e",
+            "name": "U1($2I47)"
+          },
+          {
+            "primitiveId": "879dbc8a320890c3",
+            "sheet": "d1773b46bb5f207c",
+            "name": "D1($4I21)"
+          },
+          {
+            "primitiveId": "c5a0e602bc5be972",
+            "sheet": "d1773b46bb5f207c",
+            "name": "U4($4I24)"
+          }
+        ]
+      }
+    ],
+    "doc": {
+      "documentType": 1,
+      "uuid": "74c88b37301073d8",
+      "tabId": "74c88b37301073d8@1fe22429106ff7b0924dcc5f2589b23eaf3f14bd5503dd04b149e1fe189b38cb",
+      "parentProjectUuid": "1fe22429106ff7b0924dcc5f2589b23eaf3f14bd5503dd04b149e1fe189b38cb"
+    }
+  },
+  {
+    "erc": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "e446bf420a00d04a",
+            "sheet": "74c88b37301073d8",
+            "name": "U5($1I3)"
+          },
+          {
+            "primitiveId": "034112c65e580b33",
+            "sheet": "74c88b37301073d8",
+            "name": "Y1($1I4)"
+          },
+          {
+            "primitiveId": "4e022de75e09dfac",
+            "sheet": "74c88b37301073d8",
+            "name": "SW2($1I7)"
+          },
+          {
+            "primitiveId": "b39c2de6636ac1d2",
+            "sheet": "f9c969e28133d21e",
+            "name": "SW1($2I14)"
+          },
+          {
+            "primitiveId": "3b6aed4f3e8020a5",
+            "sheet": "f9c969e28133d21e",
+            "name": "U3($2I38)"
+          },
+          {
+            "primitiveId": "bc8cdb9ce4c174c4",
+            "sheet": "f9c969e28133d21e",
+            "name": "U1($2I47)"
+          },
+          {
+            "primitiveId": "879dbc8a320890c3",
+            "sheet": "d1773b46bb5f207c",
+            "name": "D1($4I21)"
+          },
+          {
+            "primitiveId": "c5a0e602bc5be972",
+            "sheet": "d1773b46bb5f207c",
+            "name": "U4($4I24)"
+          }
+        ]
+      }
+    ],
+    "doc": {
+      "documentType": 1,
+      "uuid": "d1773b46bb5f207c",
+      "tabId": "d1773b46bb5f207c@1fe22429106ff7b0924dcc5f2589b23eaf3f14bd5503dd04b149e1fe189b38cb",
+      "parentProjectUuid": "1fe22429106ff7b0924dcc5f2589b23eaf3f14bd5503dd04b149e1fe189b38cb"
+    }
+  },
+  {
+    "erc": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "e446bf420a00d04a",
+            "sheet": "74c88b37301073d8",
+            "name": "U5($1I3)"
+          },
+          {
+            "primitiveId": "034112c65e580b33",
+            "sheet": "74c88b37301073d8",
+            "name": "Y1($1I4)"
+          },
+          {
+            "primitiveId": "4e022de75e09dfac",
+            "sheet": "74c88b37301073d8",
+            "name": "SW2($1I7)"
+          },
+          {
+            "primitiveId": "b39c2de6636ac1d2",
+            "sheet": "f9c969e28133d21e",
+            "name": "SW1($2I14)"
+          },
+          {
+            "primitiveId": "3b6aed4f3e8020a5",
+            "sheet": "f9c969e28133d21e",
+            "name": "U3($2I38)"
+          },
+          {
+            "primitiveId": "bc8cdb9ce4c174c4",
+            "sheet": "f9c969e28133d21e",
+            "name": "U1($2I47)"
+          },
+          {
+            "primitiveId": "879dbc8a320890c3",
+            "sheet": "d1773b46bb5f207c",
+            "name": "D1($4I21)"
+          },
+          {
+            "primitiveId": "c5a0e602bc5be972",
+            "sheet": "d1773b46bb5f207c",
+            "name": "U4($4I24)"
+          }
+        ]
+      }
+    ],
+    "doc": {
+      "documentType": 1,
+      "uuid": "f9c969e28133d21e",
+      "tabId": "f9c969e28133d21e@1fe22429106ff7b0924dcc5f2589b23eaf3f14bd5503dd04b149e1fe189b38cb",
+      "parentProjectUuid": "1fe22429106ff7b0924dcc5f2589b23eaf3f14bd5503dd04b149e1fe189b38cb"
+    }
+  }
+]

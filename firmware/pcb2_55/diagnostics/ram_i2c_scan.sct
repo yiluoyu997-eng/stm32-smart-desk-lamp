@@ -1,0 +1,9 @@
+LR_RAM 0x20001000 0xC000 {
+ ER_RAM 0x20001000 0xC000 {
+  ram_i2c_scan.o (RESET, +First)
+  .ANY (+RO)
+ }
+ RW_RAM 0x2000E000 0x2000 {
+  .ANY (+RW +ZI)
+ }
+}

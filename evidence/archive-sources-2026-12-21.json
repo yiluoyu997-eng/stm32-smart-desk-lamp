@@ -1,0 +1,1284 @@
+{
+  "organized_date": "2026-12-21",
+  "scope": "Project-specific material only; no new hardware tests.",
+  "source_labels": {
+    "project-workspace": "Existing local smart-lamp project workspace",
+    "prior-pcb-export": "Existing PCB2_54/55 export directory from 2026-11-26 project",
+    "prior-pcb-work": "Prior PCB project working sources",
+    "local-supplied-bom": "Previously supplied actual assembly BOM"
+  },
+  "files": [
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.1/1_source.esch",
+      "path": "hardware/history/lamp-v0.1/1_source.esch",
+      "source_sha256": "5f32eaa105a9f724f21b0d3dc059f9c08142292a61d4c84aca87d985132bd882",
+      "published_sha256": "5f32eaa105a9f724f21b0d3dc059f9c08142292a61d4c84aca87d985132bd882",
+      "bytes": 220991,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.1/1_原理图预览.webp",
+      "path": "hardware/history/lamp-v0.1/1_原理图预览.webp",
+      "source_sha256": "ddcf48aa1c9c35dc3e1af417a46629191c282dd2c9b2851ee86e72471aae2937",
+      "published_sha256": "ddcf48aa1c9c35dc3e1af417a46629191c282dd2c9b2851ee86e72471aae2937",
+      "bytes": 127066,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.1/2_source.esch",
+      "path": "hardware/history/lamp-v0.1/2_source.esch",
+      "source_sha256": "e92fe3a585a396b173e7007b625eeedb3ed95cd9f3f8c5ee0724511fd3348067",
+      "published_sha256": "e92fe3a585a396b173e7007b625eeedb3ed95cd9f3f8c5ee0724511fd3348067",
+      "bytes": 236264,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.1/2_原理图预览.webp",
+      "path": "hardware/history/lamp-v0.1/2_原理图预览.webp",
+      "source_sha256": "84849c88482160c7a2df0bd97e87f22c79c61a0fedb36fdf799758ff22526fa7",
+      "published_sha256": "84849c88482160c7a2df0bd97e87f22c79c61a0fedb36fdf799758ff22526fa7",
+      "bytes": 163466,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.1/3_source.esch",
+      "path": "hardware/history/lamp-v0.1/3_source.esch",
+      "source_sha256": "7389acfd724f08b9372a11a5bf179cbb3df3fb78195f0818129aec7b14744b20",
+      "published_sha256": "7389acfd724f08b9372a11a5bf179cbb3df3fb78195f0818129aec7b14744b20",
+      "bytes": 154944,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.1/3_原理图预览.webp",
+      "path": "hardware/history/lamp-v0.1/3_原理图预览.webp",
+      "source_sha256": "a8cd9213c609e99ca18d8daeb49b36b5b7c53a267e631ff33b3df1e374317fd8",
+      "published_sha256": "a8cd9213c609e99ca18d8daeb49b36b5b7c53a267e631ff33b3df1e374317fd8",
+      "bytes": 196710,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.1/台灯网络表.net",
+      "path": "hardware/history/lamp-v0.1/台灯网络表.net",
+      "source_sha256": "e6735961528d9e507ebe8b5dd82e23867c15ec46df4e5774be81325dc72d0bae",
+      "published_sha256": "e6735961528d9e507ebe8b5dd82e23867c15ec46df4e5774be81325dc72d0bae",
+      "bytes": 138250,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.1/智能台灯_V0.1.epro2",
+      "path": "hardware/history/lamp-v0.1/智能台灯_V0.1.epro2",
+      "source_sha256": "aebee02ed51902ea90a2f884f0d635af8138b22d949dba18cf71964cad19e5a5",
+      "published_sha256": "aebee02ed51902ea90a2f884f0d635af8138b22d949dba18cf71964cad19e5a5",
+      "bytes": 346616,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.1/继续工作说明.md",
+      "path": "hardware/history/lamp-v0.1/继续工作说明.md",
+      "source_sha256": "bba20bbbbaf28097a4dd7bac2b2997ba0f5c5e746cfa07867a2019c31f171046",
+      "published_sha256": "bba20bbbbaf28097a4dd7bac2b2997ba0f5c5e746cfa07867a2019c31f171046",
+      "bytes": 3834,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.2/01_MCU.esch",
+      "path": "hardware/history/lamp-v0.2/01_MCU.esch",
+      "source_sha256": "a619ae0e358ab45945f107f23b4264da245584d7372aaa21690913d36d4cc66e",
+      "published_sha256": "a619ae0e358ab45945f107f23b4264da245584d7372aaa21690913d36d4cc66e",
+      "bytes": 225006,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.2/01_MCU.webp",
+      "path": "hardware/history/lamp-v0.2/01_MCU.webp",
+      "source_sha256": "70bd7139d525bb529db4accf35a2f693ab8c5996cf8bf28e11bc796d2ad23bbe",
+      "published_sha256": "70bd7139d525bb529db4accf35a2f693ab8c5996cf8bf28e11bc796d2ad23bbe",
+      "bytes": 304720,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.2/02_POWER_LED.esch",
+      "path": "hardware/history/lamp-v0.2/02_POWER_LED.esch",
+      "source_sha256": "eb3703a76266afdf917cbadf696b8e49c0eecc539ea3e4d64455d98e3507a13c",
+      "published_sha256": "eb3703a76266afdf917cbadf696b8e49c0eecc539ea3e4d64455d98e3507a13c",
+      "bytes": 237246,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.2/02_POWER_LED.webp",
+      "path": "hardware/history/lamp-v0.2/02_POWER_LED.webp",
+      "source_sha256": "3714c2fd8a847f7e24ff390fa345df05881215930cdfe3adf68ee519e3c486ff",
+      "published_sha256": "3714c2fd8a847f7e24ff390fa345df05881215930cdfe3adf68ee519e3c486ff",
+      "bytes": 22924,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.2/03_INTERFACES.esch",
+      "path": "hardware/history/lamp-v0.2/03_INTERFACES.esch",
+      "source_sha256": "511ddcd1b8fb61cbf7587dd6bfbb5c5b531eca26a97bb15ede85f8405799f081",
+      "published_sha256": "511ddcd1b8fb61cbf7587dd6bfbb5c5b531eca26a97bb15ede85f8405799f081",
+      "bytes": 155680,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.2/03_INTERFACES.webp",
+      "path": "hardware/history/lamp-v0.2/03_INTERFACES.webp",
+      "source_sha256": "4b51e64107a624cdf3f0497e11cbf9104a00e4f7403f5d91e561b6c135ca0f25",
+      "published_sha256": "4b51e64107a624cdf3f0497e11cbf9104a00e4f7403f5d91e561b6c135ca0f25",
+      "bytes": 50502,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.2/BOM_草稿.csv",
+      "path": "hardware/history/lamp-v0.2/BOM_草稿.csv",
+      "source_sha256": "52c9a4d58780677595736c0fb944aec841c546bdfa1ea5533ff417db97b141f5",
+      "published_sha256": "52c9a4d58780677595736c0fb944aec841c546bdfa1ea5533ff417db97b141f5",
+      "bytes": 4805,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.2/Lamp_V02.pdf",
+      "path": "hardware/history/lamp-v0.2/Lamp_V02.pdf",
+      "source_sha256": "5a6653d7dfe5922ea66dd4cd6ba309bf4919b9bca400b34eb42c298367f5ffb6",
+      "published_sha256": "5a6653d7dfe5922ea66dd4cd6ba309bf4919b9bca400b34eb42c298367f5ffb6",
+      "bytes": 260926,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.2/智能台灯_V0.2.epro2",
+      "path": "hardware/history/lamp-v0.2/智能台灯_V0.2.epro2",
+      "source_sha256": "26eb7ffab23b213331e5bb3e7092d927e7dcfa77243fb59636ed969a9250f7ee",
+      "published_sha256": "26eb7ffab23b213331e5bb3e7092d927e7dcfa77243fb59636ed969a9250f7ee",
+      "bytes": 456287,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.2/智能台灯_V0.2.net",
+      "path": "hardware/history/lamp-v0.2/智能台灯_V0.2.net",
+      "source_sha256": "8bd84382e68935f838df7b049d41486e62a4522f7a7a1769d921ef72fb274e63",
+      "published_sha256": "8bd84382e68935f838df7b049d41486e62a4522f7a7a1769d921ef72fb274e63",
+      "bytes": 134647,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/台灯原理图_V0.2/网络核对记录.json",
+      "path": "hardware/history/lamp-v0.2/网络核对记录.json",
+      "source_sha256": "ed64de8f5fba8a41797805aedf42393fe9e0a2a45a6f68cb7846dbe5964c0c73",
+      "published_sha256": "ed64de8f5fba8a41797805aedf42393fe9e0a2a45a6f68cb7846dbe5964c0c73",
+      "bytes": 127,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/NUCLEO-F411RE_实验接线图/01_F411_DEV_PINMAP.png",
+      "path": "hardware/nucleo-f411re/archived-wiring/01_F411_DEV_PINMAP.png",
+      "source_sha256": "41f793c53ef73c13052db0a7d3bae69970493dc87aed5071e32190f03434c8a0",
+      "published_sha256": "41f793c53ef73c13052db0a7d3bae69970493dc87aed5071e32190f03434c8a0",
+      "bytes": 98324,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/NUCLEO-F411RE_实验接线图/02_MODULE_INTERFACES.png",
+      "path": "hardware/nucleo-f411re/archived-wiring/02_MODULE_INTERFACES.png",
+      "source_sha256": "a6e97a9d9e6061435a3d6f14a1491e44684b3eb39367a451135108504a005f8a",
+      "published_sha256": "a6e97a9d9e6061435a3d6f14a1491e44684b3eb39367a451135108504a005f8a",
+      "bytes": 82870,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/NUCLEO-F411RE_实验接线图/网络核对记录.json",
+      "path": "hardware/nucleo-f411re/archived-wiring/网络核对记录.json",
+      "source_sha256": "b5e78d331e623b52c80731e37b82f0912c5ed134ecaa49b3159f61ace44919d5",
+      "published_sha256": "b5e78d331e623b52c80731e37b82f0912c5ed134ecaa49b3159f61ace44919d5",
+      "bytes": 155426,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/控制器模块化载板_草案/控制器原理连接草案.md",
+      "path": "hardware/history/modular-carrier-abandoned/控制器原理连接草案.md",
+      "source_sha256": "1467ef24b7672c8a2565131e6afa3c9e1b46e3c72ff7cee74a4c9d3b19fcb5f8",
+      "published_sha256": "1467ef24b7672c8a2565131e6afa3c9e1b46e3c72ff7cee74a4c9d3b19fcb5f8",
+      "bytes": 3845,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/控制器模块化载板_草案/智能台灯控制器_工作副本.epro2",
+      "path": "hardware/history/modular-carrier-abandoned/智能台灯控制器_工作副本.epro2",
+      "source_sha256": "906dfb3a4a5f67bcff52d245b4f906a8dc521fccd490c859ab234b1356a0d096",
+      "published_sha256": "906dfb3a4a5f67bcff52d245b4f906a8dc521fccd490c859ab234b1356a0d096",
+      "bytes": 428415,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/page-0.esch",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/page-0.esch",
+      "source_sha256": "ab17c50abdbdb91cda19180778c262826510cd6ec42ab4339393dd71d0886892",
+      "published_sha256": "ab17c50abdbdb91cda19180778c262826510cd6ec42ab4339393dd71d0886892",
+      "bytes": 20736,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/page-1.esch",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/page-1.esch",
+      "source_sha256": "1bccb57c6216bcc3f3aa35b9ab565c326d3f715f856b1ee9233c14a90eb38f40",
+      "published_sha256": "1bccb57c6216bcc3f3aa35b9ab565c326d3f715f856b1ee9233c14a90eb38f40",
+      "bytes": 167719,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/page-2.esch",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/page-2.esch",
+      "source_sha256": "5f45be31d3ad50a1e510dd266a1bf6047069593c021d2169b312ef815c5e53c5",
+      "published_sha256": "5f45be31d3ad50a1e510dd266a1bf6047069593c021d2169b312ef815c5e53c5",
+      "bytes": 164562,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/page-3.esch",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/page-3.esch",
+      "source_sha256": "8ba196b715abaf2adbb1b69cb27bcb5d75e52271f2a111d54824ae7df148eee6",
+      "published_sha256": "8ba196b715abaf2adbb1b69cb27bcb5d75e52271f2a111d54824ae7df148eee6",
+      "bytes": 137119,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/page-4.esch",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/page-4.esch",
+      "source_sha256": "72ab16e2baa79a2c61a578f8c0211c80f234263866bcb1da17cfc9e10b5d7455",
+      "published_sha256": "72ab16e2baa79a2c61a578f8c0211c80f234263866bcb1da17cfc9e10b5d7455",
+      "bytes": 68114,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/netlist.json",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/netlist.json",
+      "source_sha256": "1e5c1ea901d5f7bf63223b70ddd64e28dd0f90febbd8195e99744599ec5db9a6",
+      "published_sha256": "1e5c1ea901d5f7bf63223b70ddd64e28dd0f90febbd8195e99744599ec5db9a6",
+      "bytes": 4671,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/svg-final/SCH_NUCLEO_F411_TEST_V1_1-00_SYSTEM_OVERVIEW_2026-09-19.svg",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/previews/SCH_NUCLEO_F411_TEST_V1_1-00_SYSTEM_OVERVIEW_2026-09-19.svg",
+      "source_sha256": "034fcc5fbf31e562b7523fde77afa9d37c0a7ed658261a8b59c3bed4e7a2fdf9",
+      "published_sha256": "034fcc5fbf31e562b7523fde77afa9d37c0a7ed658261a8b59c3bed4e7a2fdf9",
+      "bytes": 22695,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/svg-final/SCH_NUCLEO_F411_TEST_V1_1-00_SYSTEM_OVERVIEW_2026-09-19.svg.png",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/previews/SCH_NUCLEO_F411_TEST_V1_1-00_SYSTEM_OVERVIEW_2026-09-19.svg.png",
+      "source_sha256": "b43ffe6edb4b320c198684c761fe77bddb83133674047f73670b1f213cebc877",
+      "published_sha256": "b43ffe6edb4b320c198684c761fe77bddb83133674047f73670b1f213cebc877",
+      "bytes": 228567,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/svg-final/SCH_NUCLEO_F411_TEST_V1_2-01_NUCLEO_PINMAP_2026-09-19.svg",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/previews/SCH_NUCLEO_F411_TEST_V1_2-01_NUCLEO_PINMAP_2026-09-19.svg",
+      "source_sha256": "9d983245cd8bcddee31f205f3564c47362707652e58761e158409aa67cc11229",
+      "published_sha256": "9d983245cd8bcddee31f205f3564c47362707652e58761e158409aa67cc11229",
+      "bytes": 57944,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/svg-final/SCH_NUCLEO_F411_TEST_V1_2-01_NUCLEO_PINMAP_2026-09-19.svg.png",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/previews/SCH_NUCLEO_F411_TEST_V1_2-01_NUCLEO_PINMAP_2026-09-19.svg.png",
+      "source_sha256": "59364d470aa0af113804345fd5f4dea4a61b25f017543e65a958194823696523",
+      "published_sha256": "59364d470aa0af113804345fd5f4dea4a61b25f017543e65a958194823696523",
+      "bytes": 238133,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/svg-final/SCH_NUCLEO_F411_TEST_V1_3-02_POWER_LED_2026-09-19.svg",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/previews/SCH_NUCLEO_F411_TEST_V1_3-02_POWER_LED_2026-09-19.svg",
+      "source_sha256": "2a8f91f093c221638bbade3c0987f59896beb3ef9ff3882006aa8b8a8227f5c6",
+      "published_sha256": "2a8f91f093c221638bbade3c0987f59896beb3ef9ff3882006aa8b8a8227f5c6",
+      "bytes": 84488,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/svg-final/SCH_NUCLEO_F411_TEST_V1_3-02_POWER_LED_2026-09-19.svg.png",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/previews/SCH_NUCLEO_F411_TEST_V1_3-02_POWER_LED_2026-09-19.svg.png",
+      "source_sha256": "8107dbcec64fa36e5547c04f04d4769d8ab4ec60c0fa2153747077bb32dd6add",
+      "published_sha256": "8107dbcec64fa36e5547c04f04d4769d8ab4ec60c0fa2153747077bb32dd6add",
+      "bytes": 287415,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/svg-final/SCH_NUCLEO_F411_TEST_V1_4-03_I2C_UI_2026-09-19.svg",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/previews/SCH_NUCLEO_F411_TEST_V1_4-03_I2C_UI_2026-09-19.svg",
+      "source_sha256": "293c942fe46a9fb911f9fb14af8cddbd1ef6c493ca65eb37a06818f51e9ccd36",
+      "published_sha256": "293c942fe46a9fb911f9fb14af8cddbd1ef6c493ca65eb37a06818f51e9ccd36",
+      "bytes": 74837,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/svg-final/SCH_NUCLEO_F411_TEST_V1_4-03_I2C_UI_2026-09-19.svg.png",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/previews/SCH_NUCLEO_F411_TEST_V1_4-03_I2C_UI_2026-09-19.svg.png",
+      "source_sha256": "618595d0a1b6c4ac6b2299bf2dd47284f0fdbfb588d1cc2229a23bf2f68351ea",
+      "published_sha256": "618595d0a1b6c4ac6b2299bf2dd47284f0fdbfb588d1cc2229a23bf2f68351ea",
+      "bytes": 264703,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/svg-final/SCH_NUCLEO_F411_TEST_V1_5-04_UART_MODULES_2026-09-19.svg",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/previews/SCH_NUCLEO_F411_TEST_V1_5-04_UART_MODULES_2026-09-19.svg",
+      "source_sha256": "237d18096419320be9a9f1d0b16a146dbfcbebef4a3904b5a77a9c2743f5c774",
+      "published_sha256": "237d18096419320be9a9f1d0b16a146dbfcbebef4a3904b5a77a9c2743f5c774",
+      "bytes": 48213,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/lamp-test-v1/svg-final/SCH_NUCLEO_F411_TEST_V1_5-04_UART_MODULES_2026-09-19.svg.png",
+      "path": "hardware/nucleo-f411re/system-diagrams-2026-09-19/previews/SCH_NUCLEO_F411_TEST_V1_5-04_UART_MODULES_2026-09-19.svg.png",
+      "source_sha256": "7b146ba00a9d99650d4eb326834c77e2cfe932ffa5f9115e4bf8cfa93d3e0584",
+      "published_sha256": "7b146ba00a9d99650d4eb326834c77e2cfe932ffa5f9115e4bf8cfa93d3e0584",
+      "bytes": 254847,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/hardware/checkpoint_before_edit.epro2",
+      "path": "hardware/history/checkpoint_before_edit.epro2",
+      "source_sha256": "906dfb3a4a5f67bcff52d245b4f906a8dc521fccd490c859ab234b1356a0d096",
+      "published_sha256": "906dfb3a4a5f67bcff52d245b4f906a8dc521fccd490c859ab234b1356a0d096",
+      "bytes": 428415,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/Copper-54.png",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/Copper-54.png",
+      "source_sha256": "b055222dcbd33e1705bc388423e300ec191889a4f2364131d899e1778ede2020",
+      "published_sha256": "b055222dcbd33e1705bc388423e300ec191889a4f2364131d899e1778ede2020",
+      "bytes": 107767,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/KT-DeskLamp-PCB2_54.epro2",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/KT-DeskLamp-PCB2_54.epro2",
+      "source_sha256": "90f78fb19a5cb2daa33c9336f479b0af6b82d99a13b54b3cf7fe7009b5557a25",
+      "published_sha256": "90f78fb19a5cb2daa33c9336f479b0af6b82d99a13b54b3cf7fe7009b5557a25",
+      "bytes": 10078993,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/Layout-53-54.png",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/Layout-53-54.png",
+      "source_sha256": "55843ec405b7d6d29bc9d72396f81cb870d434752d96839089d04885d2074d0b",
+      "published_sha256": "55843ec405b7d6d29bc9d72396f81cb870d434752d96839089d04885d2074d0b",
+      "bytes": 123400,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/PCB2_54-BOM.csv",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/PCB2_54-BOM.csv",
+      "source_sha256": "a7064c495894c1b6d417d6c548eec97e7329a82515ac013aed24ea23b277f86b",
+      "published_sha256": "a7064c495894c1b6d417d6c548eec97e7329a82515ac013aed24ea23b277f86b",
+      "bytes": 4612,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/PCB2_54-CPL.csv",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/PCB2_54-CPL.csv",
+      "source_sha256": "027429551b135ded962388a7411c8026b5692c18e6e7a4008de57644c38950e4",
+      "published_sha256": "027429551b135ded962388a7411c8026b5692c18e6e7a4008de57644c38950e4",
+      "bytes": 29858,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/PCB2_54-DRC.json",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/PCB2_54-DRC.json",
+      "source_sha256": "5f065e10c74cbecb60e69399a1d0988b8caca1a29ca395958fd29b59da10ef7f",
+      "published_sha256": "5f065e10c74cbecb60e69399a1d0988b8caca1a29ca395958fd29b59da10ef7f",
+      "bytes": 1053,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/PCB2_54-Gerber.zip",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/PCB2_54-Gerber.zip",
+      "source_sha256": "36c1496e3301778684ef5593facd6ed6ed7251d525cbbc6b4729d75ebb0d6bdd",
+      "published_sha256": "36c1496e3301778684ef5593facd6ed6ed7251d525cbbc6b4729d75ebb0d6bdd",
+      "bytes": 106733,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/PCB2_54-Handoff.md",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/PCB2_54-Handoff.md",
+      "source_sha256": "d74ffee5680faa020740f8af11cb11974c8de35ab70849c4f0bfe251e6485925",
+      "published_sha256": "d74ffee5680faa020740f8af11cb11974c8de35ab70849c4f0bfe251e6485925",
+      "bytes": 5177,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/Pin-audit.csv",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/Pin-audit.csv",
+      "source_sha256": "d557f6958e648642b17588c6650086c36025110c86bcb1b73e4c6a354cf3ef22",
+      "published_sha256": "d557f6958e648642b17588c6650086c36025110c86bcb1b73e4c6a354cf3ef22",
+      "bytes": 5378,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/Plane-projection.csv",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/Plane-projection.csv",
+      "source_sha256": "fb2eaf19631d85af39923decc324d600cc66250e5aa8673b893604ccd45c5fbf",
+      "published_sha256": "fb2eaf19631d85af39923decc324d600cc66250e5aa8673b893604ccd45c5fbf",
+      "bytes": 165,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/Route-comparison.csv",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/Route-comparison.csv",
+      "source_sha256": "5f97eb003df26181929f434f41963a58498a603d7863a0896f3e52c30df5bf0b",
+      "published_sha256": "5f97eb003df26181929f434f41963a58498a603d7863a0896f3e52c30df5bf0b",
+      "bytes": 1098,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/Schematic-ERC.json",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/Schematic-ERC.json",
+      "source_sha256": "5b48f4c5dd5e51947fd8f52d573b2556a78c5c8d0b441907fd1ab58f682fb78a",
+      "published_sha256": "5b48f4c5dd5e51947fd8f52d573b2556a78c5c8d0b441907fd1ab58f682fb78a",
+      "bytes": 677,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_54/SHA256.txt",
+      "path": "hardware/history/pcb2_54/release-2026-11-26/SHA256.txt",
+      "source_sha256": "9d7ecca8573a7e3e6b7deb9b6d747a794f1fdaea76e925e12ce30d492a6fc59c",
+      "published_sha256": "9d7ecca8573a7e3e6b7deb9b6d747a794f1fdaea76e925e12ce30d492a6fc59c",
+      "bytes": 1023,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/KT-DeskLamp-PCB2_55.epro2",
+      "path": "hardware/pcb2_55/release-2026-11-27/KT-DeskLamp-PCB2_55.epro2",
+      "source_sha256": "f0479662d3127dc8b1f99af56cc1c54cbef4e2c41e01df7f75a24a046ea34450",
+      "published_sha256": "f0479662d3127dc8b1f99af56cc1c54cbef4e2c41e01df7f75a24a046ea34450",
+      "bytes": 10631563,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/PCB2_55-BOM.csv",
+      "path": "hardware/pcb2_55/release-2026-11-27/PCB2_55-BOM.csv",
+      "source_sha256": "17125a9bcf9b2ac9fb4f4dedc41496d95f5b0b10351dc5a7c5615b6310f412d0",
+      "published_sha256": "17125a9bcf9b2ac9fb4f4dedc41496d95f5b0b10351dc5a7c5615b6310f412d0",
+      "bytes": 5062,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/PCB2_55-CPL.csv",
+      "path": "hardware/pcb2_55/release-2026-11-27/PCB2_55-CPL.csv",
+      "source_sha256": "dd0531d96fded542b459b94e8ffe96a8b38713cbd7b9e8aa1904d07216ef7687",
+      "published_sha256": "dd0531d96fded542b459b94e8ffe96a8b38713cbd7b9e8aa1904d07216ef7687",
+      "bytes": 32836,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/PCB2_55-DRC.json",
+      "path": "hardware/pcb2_55/release-2026-11-27/PCB2_55-DRC.json",
+      "source_sha256": "16d52894810ba52c7f4c528416387e38983fd64e0d766b3cf28ce37f45f8294e",
+      "published_sha256": "16d52894810ba52c7f4c528416387e38983fd64e0d766b3cf28ce37f45f8294e",
+      "bytes": 1097,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/PCB2_55-Gerber.zip",
+      "path": "hardware/pcb2_55/release-2026-11-27/PCB2_55-Gerber.zip",
+      "source_sha256": "30118a5c1955fa70e7496bb9ba386644d3acbc70644067afbcaba080a5f5110e",
+      "published_sha256": "30118a5c1955fa70e7496bb9ba386644d3acbc70644067afbcaba080a5f5110e",
+      "bytes": 117038,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/PCB2_55-Handoff.md",
+      "path": "hardware/pcb2_55/release-2026-11-27/PCB2_55-Handoff.md",
+      "source_sha256": "1605af8cbd9623159fba439c83485a3b6662f10f91371d999641f7e2d97d498f",
+      "published_sha256": "1605af8cbd9623159fba439c83485a3b6662f10f91371d999641f7e2d97d498f",
+      "bytes": 7554,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/PCB2_55-Schematic.pdf",
+      "path": "hardware/pcb2_55/release-2026-11-27/PCB2_55-Schematic.pdf",
+      "source_sha256": "625a985c361272a987a49436375a6f188960c8632fa51ddc10a8718043b9721e",
+      "published_sha256": "625a985c361272a987a49436375a6f188960c8632fa51ddc10a8718043b9721e",
+      "bytes": 287330,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/Pin-audit.csv",
+      "path": "hardware/pcb2_55/release-2026-11-27/Pin-audit.csv",
+      "source_sha256": "5b2f1a01edf546eff43a8765d299e43e85744808956fa451698e0b5ac887d2b4",
+      "published_sha256": "5b2f1a01edf546eff43a8765d299e43e85744808956fa451698e0b5ac887d2b4",
+      "bytes": 7492,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/Schematic-ERC.json",
+      "path": "hardware/pcb2_55/release-2026-11-27/Schematic-ERC.json",
+      "source_sha256": "86467cd0efd5ebab55434a007f147f44d359b10682426930901c9f17f28a5cdb",
+      "published_sha256": "86467cd0efd5ebab55434a007f147f44d359b10682426930901c9f17f28a5cdb",
+      "bytes": 4869,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/Schematic-Netlist-R55.json",
+      "path": "hardware/pcb2_55/release-2026-11-27/Schematic-Netlist-R55.json",
+      "source_sha256": "3b8c1f36e59f28f8507943ceff6356d438d8eaa31e0972c2ded9d781fe3fccab",
+      "published_sha256": "3b8c1f36e59f28f8507943ceff6356d438d8eaa31e0972c2ded9d781fe3fccab",
+      "bytes": 218898,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/SHA256.txt",
+      "path": "hardware/pcb2_55/release-2026-11-27/SHA256.txt",
+      "source_sha256": "ee8bc8637be3f4d3cb4e90239d628078dc5a81bce214b13e0ab4933be5152d78",
+      "published_sha256": "ee8bc8637be3f4d3cb4e90239d628078dc5a81bce214b13e0ab4933be5152d78",
+      "bytes": 1295,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/Copper-55.png",
+      "path": "hardware/pcb2_55/release-2026-11-27/Copper-55.png",
+      "source_sha256": "81903d059fb43103d23629b63ec6fb12939bb24d35c5cc52254e7357d8e50406",
+      "published_sha256": "81903d059fb43103d23629b63ec6fb12939bb24d35c5cc52254e7357d8e50406",
+      "bytes": 122458,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/Copper-comparison.csv",
+      "path": "hardware/pcb2_55/release-2026-11-27/Copper-comparison.csv",
+      "source_sha256": "4bd9d3e8d874cba414a8eecbae5df52fde776331fa0e9b304fa499e7e9532d4d",
+      "published_sha256": "4bd9d3e8d874cba414a8eecbae5df52fde776331fa0e9b304fa499e7e9532d4d",
+      "bytes": 1282,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/Ground-reference.csv",
+      "path": "hardware/pcb2_55/release-2026-11-27/Ground-reference.csv",
+      "source_sha256": "4409d0331a300802e9b8ede356333830f83055fefd615584471be004c1e7a78b",
+      "published_sha256": "4409d0331a300802e9b8ede356333830f83055fefd615584471be004c1e7a78b",
+      "bytes": 203,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/Layout-54-55.png",
+      "path": "hardware/pcb2_55/release-2026-11-27/Layout-54-55.png",
+      "source_sha256": "3e86f954a2ee3614fc156fcef51168bd61c3b568003ad967b9d73d3669dbcb43",
+      "published_sha256": "3e86f954a2ee3614fc156fcef51168bd61c3b568003ad967b9d73d3669dbcb43",
+      "bytes": 133282,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/Plane-projection.csv",
+      "path": "hardware/pcb2_55/release-2026-11-27/Plane-projection.csv",
+      "source_sha256": "90355789f902824f5d4a6b39fba0151c8311d6a23a26acf8d078f9966c8906f8",
+      "published_sha256": "90355789f902824f5d4a6b39fba0151c8311d6a23a26acf8d078f9966c8906f8",
+      "bytes": 203,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/PCB2_55-Schematic-Preview.png",
+      "path": "hardware/pcb2_55/release-2026-11-27/PCB2_55-Schematic-Preview.png",
+      "source_sha256": "0e92877f163bb016243751287ac4319d28d0e392e7ff46bf346c1c3217efb490",
+      "published_sha256": "0e92877f163bb016243751287ac4319d28d0e392e7ff46bf346c1c3217efb490",
+      "bytes": 392231,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/Schematic-page-1.png",
+      "path": "hardware/pcb2_55/release-2026-11-27/Schematic-page-1.png",
+      "source_sha256": "c41a85eeaea3d797d02bc3d0f279098f2b46f60973a8041d5666bd70220ea62d",
+      "published_sha256": "c41a85eeaea3d797d02bc3d0f279098f2b46f60973a8041d5666bd70220ea62d",
+      "bytes": 198095,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/Schematic-page-2.png",
+      "path": "hardware/pcb2_55/release-2026-11-27/Schematic-page-2.png",
+      "source_sha256": "09b9e7e144c3f393e2e35771e343681687d303a5fc3df5e7c6c607888d62ffe1",
+      "published_sha256": "09b9e7e144c3f393e2e35771e343681687d303a5fc3df5e7c6c607888d62ffe1",
+      "bytes": 345521,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/Schematic-page-3.png",
+      "path": "hardware/pcb2_55/release-2026-11-27/Schematic-page-3.png",
+      "source_sha256": "88bd797b13f0a5a050d31f4a3cfebb92c2aecf0d6fead9fdbc9b2dca7c06df75",
+      "published_sha256": "88bd797b13f0a5a050d31f4a3cfebb92c2aecf0d6fead9fdbc9b2dca7c06df75",
+      "bytes": 215928,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/PCB2_55-Complete-Circuit.png",
+      "path": "hardware/pcb2_55/release-2026-11-27/PCB2_55-Complete-Circuit.png",
+      "source_sha256": "56e6816b898534fba0870061bf1c61b26b0269a72cafe736d9320095e6113c8e",
+      "published_sha256": "56e6816b898534fba0870061bf1c61b26b0269a72cafe736d9320095e6113c8e",
+      "bytes": 366834,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/PCB2_55-Complete-Circuit.svg",
+      "path": "hardware/pcb2_55/release-2026-11-27/PCB2_55-Complete-Circuit.svg",
+      "source_sha256": "2549474dac55f39aa9834f887a33a0ada4fa84825011dfd70a2bb17ce083152f",
+      "published_sha256": "2549474dac55f39aa9834f887a33a0ada4fa84825011dfd70a2bb17ce083152f",
+      "bytes": 24399,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/KT-DeskLamp-PCB2_55-SilkFix.epro2",
+      "path": "hardware/pcb2_55/revisions/2026-12-02-silkscreen/KT-DeskLamp-PCB2_55-SilkFix.epro2",
+      "source_sha256": "209e042e2fd928c92a084866ae3a4200485273083781dddba762c61113c03136",
+      "published_sha256": "209e042e2fd928c92a084866ae3a4200485273083781dddba762c61113c03136",
+      "bytes": 10492987,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-export/PCB2_55/PCB2_55-Gerber-SilkFix.zip",
+      "path": "hardware/pcb2_55/revisions/2026-12-02-silkscreen/PCB2_55-Gerber-SilkFix.zip",
+      "source_sha256": "d4e50be6340e991bd7b9ff10f70037b7f129977bfb7f774b6931f4cfb12b955e",
+      "published_sha256": "d4e50be6340e991bd7b9ff10f70037b7f129977bfb7f774b6931f4cfb12b955e",
+      "bytes": 112004,
+      "transformation": "none"
+    },
+    {
+      "source": "prior-pcb-work/pcb55/fix_r55_labels.py",
+      "path": "hardware/pcb2_55/revisions/2026-12-02-silkscreen/fix_r55_labels.py",
+      "source_sha256": "663a0ec387a69331ff66f70c798320b96aaa502f4db8579395a8666ae2dee647",
+      "published_sha256": "663a0ec387a69331ff66f70c798320b96aaa502f4db8579395a8666ae2dee647",
+      "bytes": 2539,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/boot_state_latest.json",
+      "path": "evidence/pcb2_55-2026-12/boot_state_latest.json",
+      "source_sha256": "4d5f7999b80eea7e094544af3820bdd1bfb1590119f0a7de6bef775704cabd08",
+      "published_sha256": "4d5f7999b80eea7e094544af3820bdd1bfb1590119f0a7de6bef775704cabd08",
+      "bytes": 1090,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/debug_recovery_latest.json",
+      "path": "evidence/pcb2_55-2026-12/debug_recovery_latest.json",
+      "source_sha256": "855b579ce1c79c5b19b0467d6dc83ed90f077b78a4eba70d6480e2fcc04878b9",
+      "published_sha256": "855b579ce1c79c5b19b0467d6dc83ed90f077b78a4eba70d6480e2fcc04878b9",
+      "bytes": 341,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/design_review_20261201.json",
+      "path": "evidence/pcb2_55-2026-12/design_review_20261201.json",
+      "source_sha256": "b38f467f5e2f3e898803dee3b9e16b6f6a3cef492fc384d7d0a7d954bd22b2a4",
+      "published_sha256": "6115735c6451552b2e0471eef781b53b22653d2adac8d3f7652184c45308e0a9",
+      "bytes": 2207,
+      "transformation": "omit absolute local path values"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/design_review_20261202.json",
+      "path": "evidence/pcb2_55-2026-12/design_review_20261202.json",
+      "source_sha256": "011811ddfa721db61f4124de14434fa227a4d4587a47d887904b4f8d708815f1",
+      "published_sha256": "0f8385abb5d4cff0db7b1aa00620fcc72d8b02a727d0eaebef325818d7d50555",
+      "bytes": 2207,
+      "transformation": "omit absolute local path values"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/direct_swd_after_confirmed_power.json",
+      "path": "evidence/pcb2_55-2026-12/direct_swd_after_confirmed_power.json",
+      "source_sha256": "fbaeb25bb6d4180289278cc030e21689e6d922d1e815c1bcbac27ac9e211a2da",
+      "published_sha256": "fbaeb25bb6d4180289278cc030e21689e6d922d1e815c1bcbac27ac9e211a2da",
+      "bytes": 386,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/external_identity_latest.json",
+      "path": "evidence/pcb2_55-2026-12/external_identity_latest.json",
+      "source_sha256": "d17085cae3ecc8da5d0e7a2b69371f51e0964e69c9110fc729e16079f0d7eaf2",
+      "published_sha256": "d17085cae3ecc8da5d0e7a2b69371f51e0964e69c9110fc729e16079f0d7eaf2",
+      "bytes": 159,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/functional_test_progress.json",
+      "path": "evidence/pcb2_55-2026-12/functional_test_progress.json",
+      "source_sha256": "2a8dc01da86e804b53bb872c5602a1fc79d49f3b6288a940aca4953a4b8efc67",
+      "published_sha256": "2a8dc01da86e804b53bb872c5602a1fc79d49f3b6288a940aca4953a4b8efc67",
+      "bytes": 3739,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/i2c_bare_board_pull_test_latest.json",
+      "path": "evidence/pcb2_55-2026-12/i2c_bare_board_pull_test_latest.json",
+      "source_sha256": "875b16cce71b8ebdf4cb6aa38d76d37ce2d8433b623443b3a2917292ec9a1f94",
+      "published_sha256": "875b16cce71b8ebdf4cb6aa38d76d37ce2d8433b623443b3a2917292ec9a1f94",
+      "bytes": 737,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/i2c_recovery_latest.json",
+      "path": "evidence/pcb2_55-2026-12/i2c_recovery_latest.json",
+      "source_sha256": "0d8764f3990b0a21db12a72be6986fda58f37b14a1def6393fa9fd54fe51596c",
+      "published_sha256": "0d8764f3990b0a21db12a72be6986fda58f37b14a1def6393fa9fd54fe51596c",
+      "bytes": 1121,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/nucleo_probe_isolation_latest.json",
+      "path": "evidence/pcb2_55-2026-12/nucleo_probe_isolation_latest.json",
+      "source_sha256": "4ad145760f1687cc605dde5e6d74b387addb3a752708f3e9b85c2ffa31f2e2a7",
+      "published_sha256": "4ad145760f1687cc605dde5e6d74b387addb3a752708f3e9b85c2ffa31f2e2a7",
+      "bytes": 600,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_after_resolder.json",
+      "path": "evidence/pcb2_55-2026-12/oled_after_resolder.json",
+      "source_sha256": "73fdd33662617e871e467251b8dc871b69e123480c0b373c58ca0963b39d99ff",
+      "published_sha256": "73fdd33662617e871e467251b8dc871b69e123480c0b373c58ca0963b39d99ff",
+      "bytes": 175,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_after_resolder_latest.json",
+      "path": "evidence/pcb2_55-2026-12/oled_after_resolder_latest.json",
+      "source_sha256": "5b2150308659b9561a8dc71f1c5cfbfa3c78aaf28ef1121d027c59c79c86c1e5",
+      "published_sha256": "5b2150308659b9561a8dc71f1c5cfbfa3c78aaf28ef1121d027c59c79c86c1e5",
+      "bytes": 106,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_after_resolder_recheck.json",
+      "path": "evidence/pcb2_55-2026-12/oled_after_resolder_recheck.json",
+      "source_sha256": "5b2150308659b9561a8dc71f1c5cfbfa3c78aaf28ef1121d027c59c79c86c1e5",
+      "published_sha256": "5b2150308659b9561a8dc71f1c5cfbfa3c78aaf28ef1121d027c59c79c86c1e5",
+      "bytes": 106,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_bus_diagnostic.json",
+      "path": "evidence/pcb2_55-2026-12/oled_bus_diagnostic.json",
+      "source_sha256": "d3de679d380e147ed42a90c3bd66f8ddee34c90cff105def4525fc606666bf29",
+      "published_sha256": "d3de679d380e147ed42a90c3bd66f8ddee34c90cff105def4525fc606666bf29",
+      "bytes": 226,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_cold_restart.json",
+      "path": "evidence/pcb2_55-2026-12/oled_cold_restart.json",
+      "source_sha256": "c7fdc500262a646abfe0ecd90aeeac49acecfc4c1b9b951eda27c081bb32b6d0",
+      "published_sha256": "c7fdc500262a646abfe0ecd90aeeac49acecfc4c1b9b951eda27c081bb32b6d0",
+      "bytes": 1680,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_debug_launch_latest.json",
+      "path": "evidence/pcb2_55-2026-12/oled_debug_launch_latest.json",
+      "source_sha256": "7eba825420b7da5e98634a7b069c1428ae43fd174116b29f7101815f3ed0f6f2",
+      "published_sha256": "7eba825420b7da5e98634a7b069c1428ae43fd174116b29f7101815f3ed0f6f2",
+      "bytes": 1864,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_diag_verification.json",
+      "path": "evidence/pcb2_55-2026-12/oled_diag_verification.json",
+      "source_sha256": "398ae56219e9cd6a1dfac08d6c90f6e377ba24a3512b54441ff0348372f5575e",
+      "published_sha256": "1543f56c317967bc580e3242cb3efb851aae92d2c7e9a56f8a42895408ef9a18",
+      "bytes": 1749,
+      "transformation": "omit absolute local path values"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_direct_retry_latest.json",
+      "path": "evidence/pcb2_55-2026-12/oled_direct_retry_latest.json",
+      "source_sha256": "c29452035039985622c8016b4a03e475f3e3fc823836e6bcd599f66138378012",
+      "published_sha256": "c29452035039985622c8016b4a03e475f3e3fc823836e6bcd599f66138378012",
+      "bytes": 2022,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_disconnected_recheck.json",
+      "path": "evidence/pcb2_55-2026-12/oled_disconnected_recheck.json",
+      "source_sha256": "8ba627c45193060277b989c992a97a658115612220b7c6d6306278d1bfe89306",
+      "published_sha256": "8ba627c45193060277b989c992a97a658115612220b7c6d6306278d1bfe89306",
+      "bytes": 504,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_drive_isolation.json",
+      "path": "evidence/pcb2_55-2026-12/oled_drive_isolation.json",
+      "source_sha256": "abb9ea689c3aaf130068cee556e3ece68b21565c1d5d8578f4068d7e8de18cac",
+      "published_sha256": "abb9ea689c3aaf130068cee556e3ece68b21565c1d5d8578f4068d7e8de18cac",
+      "bytes": 204,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_retry.json",
+      "path": "evidence/pcb2_55-2026-12/oled_retry.json",
+      "source_sha256": "a03cde9227cb0a7d2cc23edef379a3c5ab9ba978cf3ee76b1bd67f4ec322324f",
+      "published_sha256": "a03cde9227cb0a7d2cc23edef379a3c5ab9ba978cf3ee76b1bd67f4ec322324f",
+      "bytes": 287,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_voltage_logic_comparison.json",
+      "path": "evidence/pcb2_55-2026-12/oled_voltage_logic_comparison.json",
+      "source_sha256": "5fc60fe78e2aa88b021132eff5ad51acb26c00949409ad12a62462be7c78dba0",
+      "published_sha256": "5fc60fe78e2aa88b021132eff5ad51acb26c00949409ad12a62462be7c78dba0",
+      "bytes": 1367,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/pb9_weak_pull_isolation.json",
+      "path": "evidence/pcb2_55-2026-12/pb9_weak_pull_isolation.json",
+      "source_sha256": "8aac800cafac607496b57af04951c7a5119095c157524ca09f7709dd9a213591",
+      "published_sha256": "8aac800cafac607496b57af04951c7a5119095c157524ca09f7709dd9a213591",
+      "bytes": 1044,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/power_incident_20261202.json",
+      "path": "evidence/pcb2_55-2026-12/power_incident_20261202.json",
+      "source_sha256": "7663eb3c930fb6128e815aded03478328b954888ad2756be41cf5ea185a8033c",
+      "published_sha256": "7663eb3c930fb6128e815aded03478328b954888ad2756be41cf5ea185a8033c",
+      "bytes": 1655,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/probe_link_readonly_latest.json",
+      "path": "evidence/pcb2_55-2026-12/probe_link_readonly_latest.json",
+      "source_sha256": "f9350c91fa6317421ed36bdadfabf874eede303fed7ba5f4ca346595ac2cd4ce",
+      "published_sha256": "f9350c91fa6317421ed36bdadfabf874eede303fed7ba5f4ca346595ac2cd4ce",
+      "bytes": 1051,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/ram_i2c_scan_latest.json",
+      "path": "evidence/pcb2_55-2026-12/ram_i2c_scan_latest.json",
+      "source_sha256": "657ef3e88989893f05cd7f0c79b1784cb6c81eaa252f6153906398dd8d0ebda0",
+      "published_sha256": "4d16729cb7af1898c3e20a5a51542b60d1fc97b934150b0de5593f342a19f2a1",
+      "bytes": 601,
+      "transformation": "omit absolute local path values"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/raw_core_latest.json",
+      "path": "evidence/pcb2_55-2026-12/raw_core_latest.json",
+      "source_sha256": "2de267c25702f7bd1309c72c22353836550f027b26d5ba77273da8bf655b499f",
+      "published_sha256": "2de267c25702f7bd1309c72c22353836550f027b26d5ba77273da8bf655b499f",
+      "bytes": 521,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/reconnect_verification.json",
+      "path": "evidence/pcb2_55-2026-12/reconnect_verification.json",
+      "source_sha256": "a93256453c49c8c84fb78873dc9af791144c89d61b2a3efa8404a6b98a9416f9",
+      "published_sha256": "a93256453c49c8c84fb78873dc9af791144c89d61b2a3efa8404a6b98a9416f9",
+      "bytes": 1187,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/reconnection_latest.json",
+      "path": "evidence/pcb2_55-2026-12/reconnection_latest.json",
+      "source_sha256": "31beb6f418ebd467f511818e1b6cbd64221146209e17a9f16c79180206dc3497",
+      "published_sha256": "31beb6f418ebd467f511818e1b6cbd64221146209e17a9f16c79180206dc3497",
+      "bytes": 132,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/run_12V_verification.json",
+      "path": "evidence/pcb2_55-2026-12/run_12V_verification.json",
+      "source_sha256": "2f65f3487ffa123da682c2cf480c8de2028b6df2dd33edd57f27550509037194",
+      "published_sha256": "2f65f3487ffa123da682c2cf480c8de2028b6df2dd33edd57f27550509037194",
+      "bytes": 646,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/selftest_result.json",
+      "path": "evidence/pcb2_55-2026-12/selftest_result.json",
+      "source_sha256": "72e83bb261be84c560d84978057a65fdcc87e5fbbf93efbae30e950280d58be6",
+      "published_sha256": "f275e7752edda73252332035c9bb5d08489915984238f4c023ac71724a4ad14e",
+      "bytes": 398,
+      "transformation": "omit absolute local path values"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/stlink_after_resolder_diagnostic.json",
+      "path": "evidence/pcb2_55-2026-12/stlink_after_resolder_diagnostic.json",
+      "source_sha256": "ef46d0d578e572a586f6f86a95c4197d3ec6e12d06a1cb9ed5c7e471edc9dbe0",
+      "published_sha256": "ef46d0d578e572a586f6f86a95c4197d3ec6e12d06a1cb9ed5c7e471edc9dbe0",
+      "bytes": 112,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/unloaded_gpio_baseline.json",
+      "path": "evidence/pcb2_55-2026-12/unloaded_gpio_baseline.json",
+      "source_sha256": "6fb78760a88fbe216aa754cf112fdfdbc87c06e135db8cbcd97271b14c59de58",
+      "published_sha256": "6fb78760a88fbe216aa754cf112fdfdbc87c06e135db8cbcd97271b14c59de58",
+      "bytes": 197,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/check_nucleo_probe.py",
+      "path": "firmware/pcb2_55/diagnostics/check_nucleo_probe.py",
+      "source_sha256": "a377fd775e6a90471f75fd324c508b4ccd315088147ca60e85b292695bf39988",
+      "published_sha256": "a377fd775e6a90471f75fd324c508b4ccd315088147ca60e85b292695bf39988",
+      "bytes": 1950,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/clear_i2c_bus.py",
+      "path": "firmware/pcb2_55/diagnostics/clear_i2c_bus.py",
+      "source_sha256": "e613bb2edc38712af9867f8b4a5cc0357935e6ea0f84cc46a6ee695f1936df84",
+      "published_sha256": "e613bb2edc38712af9867f8b4a5cc0357935e6ea0f84cc46a6ee695f1936df84",
+      "bytes": 3112,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/diagnose_i2c_inputs.py",
+      "path": "firmware/pcb2_55/diagnostics/diagnose_i2c_inputs.py",
+      "source_sha256": "a3f0a5ff411972ddecd756eb78491feaacaa9ccfd7a632677d2b691c21cb9aa2",
+      "published_sha256": "a3f0a5ff411972ddecd756eb78491feaacaa9ccfd7a632677d2b691c21cb9aa2",
+      "bytes": 2202,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/flash_oled_diag.py",
+      "path": "firmware/pcb2_55/diagnostics/flash_oled_diag.py",
+      "source_sha256": "470495bd32051d196f6b54ac4aa05c10035e34409a5bff689410dda12eb00883",
+      "published_sha256": "470495bd32051d196f6b54ac4aa05c10035e34409a5bff689410dda12eb00883",
+      "bytes": 2408,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/identify_external_target.py",
+      "path": "firmware/pcb2_55/diagnostics/identify_external_target.py",
+      "source_sha256": "8392bab57e32721f0e5a9c0c857e5a0b2b4862654816f4ed44848c1ec1b91361",
+      "published_sha256": "8392bab57e32721f0e5a9c0c857e5a0b2b4862654816f4ed44848c1ec1b91361",
+      "bytes": 2085,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/inspect_boot_state.py",
+      "path": "firmware/pcb2_55/diagnostics/inspect_boot_state.py",
+      "source_sha256": "c5ef020d7dc48b52a15345e0e943d6e2bcc01b77b4c6f5e12bb9d3f27c54eb2c",
+      "published_sha256": "c5ef020d7dc48b52a15345e0e943d6e2bcc01b77b4c6f5e12bb9d3f27c54eb2c",
+      "bytes": 1733,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/inspect_raw_core.py",
+      "path": "firmware/pcb2_55/diagnostics/inspect_raw_core.py",
+      "source_sha256": "8f7b4db62152f3881a09f4e8e5ea6409189a767c248cda01a41a9a324ad25c3e",
+      "published_sha256": "8f7b4db62152f3881a09f4e8e5ea6409189a767c248cda01a41a9a324ad25c3e",
+      "bytes": 1865,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/launch_oled_diagnostic.py",
+      "path": "firmware/pcb2_55/diagnostics/launch_oled_diagnostic.py",
+      "source_sha256": "1045cd3cfd4417382ce5b1b1effa0f39fb169d9692d73b276bcbf98e121f2357",
+      "published_sha256": "1045cd3cfd4417382ce5b1b1effa0f39fb169d9692d73b276bcbf98e121f2357",
+      "bytes": 3196,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_diag.c",
+      "path": "firmware/pcb2_55/diagnostics/oled_diag.c",
+      "source_sha256": "29356e14c6805ac953b255af1f387ceae68fdfebe31813658665b852a0b05378",
+      "published_sha256": "29356e14c6805ac953b255af1f387ceae68fdfebe31813658665b852a0b05378",
+      "bytes": 5787,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/oled_diag.sct",
+      "path": "firmware/pcb2_55/diagnostics/oled_diag.sct",
+      "source_sha256": "c87da98c77e2f7f297c3ab1486dfcc90b3ccf21b725ab2c248ee4fd26a579f4b",
+      "published_sha256": "c87da98c77e2f7f297c3ab1486dfcc90b3ccf21b725ab2c248ee4fd26a579f4b",
+      "bytes": 158,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/prepare_ram_scan.py",
+      "path": "firmware/pcb2_55/diagnostics/prepare_ram_scan.py",
+      "source_sha256": "921e536c54d7fa7e1300dd9f75b1221992ddfcf290045592e6979657387a3c24",
+      "published_sha256": "921e536c54d7fa7e1300dd9f75b1221992ddfcf290045592e6979657387a3c24",
+      "bytes": 2378,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/probe_link_readonly.py",
+      "path": "firmware/pcb2_55/diagnostics/probe_link_readonly.py",
+      "source_sha256": "bd6125b1e2713aa77d707d1b667a6f06d7259f6264fc5ed1c0d2938f6cdffbbb",
+      "published_sha256": "bd6125b1e2713aa77d707d1b667a6f06d7259f6264fc5ed1c0d2938f6cdffbbb",
+      "bytes": 1620,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/ram_i2c_scan.c",
+      "path": "firmware/pcb2_55/diagnostics/ram_i2c_scan.c",
+      "source_sha256": "cf037557e7e9e06091753874f5d0318531920939e0167b6ac5f285ea0ea9f5b3",
+      "published_sha256": "cf037557e7e9e06091753874f5d0318531920939e0167b6ac5f285ea0ea9f5b3",
+      "bytes": 6440,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/ram_i2c_scan.sct",
+      "path": "firmware/pcb2_55/diagnostics/ram_i2c_scan.sct",
+      "source_sha256": "d9a0ebb98a044c520a3d942877e0d5d4f9551c850c6582069c663aa8eafab09d",
+      "published_sha256": "d9a0ebb98a044c520a3d942877e0d5d4f9551c850c6582069c663aa8eafab09d",
+      "bytes": 163,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/recover_debug_execution.py",
+      "path": "firmware/pcb2_55/diagnostics/recover_debug_execution.py",
+      "source_sha256": "2c0fae2d1c0a1b363767541cd474a5fdf5e670e54def172a52c42389976e244a",
+      "published_sha256": "2c0fae2d1c0a1b363767541cd474a5fdf5e670e54def172a52c42389976e244a",
+      "bytes": 1384,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/retry_oled_live.py",
+      "path": "firmware/pcb2_55/diagnostics/retry_oled_live.py",
+      "source_sha256": "c5e902a4472051760be38cc2c013f38a3bce6b21e6973d2bf07269f7a50959ff",
+      "published_sha256": "c5e902a4472051760be38cc2c013f38a3bce6b21e6973d2bf07269f7a50959ff",
+      "bytes": 2156,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/review_design.py",
+      "path": "firmware/pcb2_55/diagnostics/review_design.py",
+      "source_sha256": "a642fbfda506a4355093956960c324cce8577ad1303f0ecae691a116170618fd",
+      "published_sha256": "a642fbfda506a4355093956960c324cce8577ad1303f0ecae691a116170618fd",
+      "bytes": 7355,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/run_ram_i2c_scan.py",
+      "path": "firmware/pcb2_55/diagnostics/run_ram_i2c_scan.py",
+      "source_sha256": "d00ab57fed897c56fb4bb54640d3d0b2f7b8884d519933cb8f5b20c0ead500c6",
+      "published_sha256": "d00ab57fed897c56fb4bb54640d3d0b2f7b8884d519933cb8f5b20c0ead500c6",
+      "bytes": 5671,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/run_selftest.py",
+      "path": "firmware/pcb2_55/diagnostics/run_selftest.py",
+      "source_sha256": "0c1ca5b0921ae004a17def9b10f43a36f428c2196d241412e42aef478fe37860",
+      "published_sha256": "0c1ca5b0921ae004a17def9b10f43a36f428c2196d241412e42aef478fe37860",
+      "bytes": 3770,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/selftest.c",
+      "path": "firmware/pcb2_55/diagnostics/selftest.c",
+      "source_sha256": "2056d2169e2e1782312905f06f96f37b3f1d400c1df899312839f8c062c3b821",
+      "published_sha256": "2056d2169e2e1782312905f06f96f37b3f1d400c1df899312839f8c062c3b821",
+      "bytes": 2610,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/selftest.sct",
+      "path": "firmware/pcb2_55/diagnostics/selftest.sct",
+      "source_sha256": "7e7b3a4a08fedbbce10c002719df2f7d60f52ed948ac78ff325c1a4cc693b81a",
+      "published_sha256": "7e7b3a4a08fedbbce10c002719df2f7d60f52ed948ac78ff325c1a4cc693b81a",
+      "bytes": 187,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/work/pcb55-bringup/IMG_1818.jpg",
+      "path": "evidence/pcb2_55-2026-12/assembled-board-detail.jpg",
+      "source_sha256": "45eea57f51fdadb700095c269b9d5963cec83eec8fb01c4e5e58aaf97d1a3dc3",
+      "published_sha256": "45eea57f51fdadb700095c269b9d5963cec83eec8fb01c4e5e58aaf97d1a3dc3",
+      "bytes": 785818,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/02_测试版硬件方案与采购清单_V1.0.md",
+      "path": "docs/history/planning/02_测试版硬件方案与采购清单_V1.0.md",
+      "source_sha256": "2a0eb10831a5dcf4d5611257b6dd52119eff7ede2839486938c9c4838f9c3657",
+      "published_sha256": "2a0eb10831a5dcf4d5611257b6dd52119eff7ede2839486938c9c4838f9c3657",
+      "bytes": 8710,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/02_硬件方案与原理图核对_2026-09-13.md",
+      "path": "docs/history/planning/02_硬件方案与原理图核对_2026-09-13.md",
+      "source_sha256": "688f9135c025641693cd15aff23d1656656cd9bb32600a5041a2b24efee3f878",
+      "published_sha256": "688f9135c025641693cd15aff23d1656656cd9bb32600a5041a2b24efee3f878",
+      "bytes": 6427,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/03_系统图与原理图执行记录_2026-09-19.md",
+      "path": "docs/history/planning/03_系统图与原理图执行记录_2026-09-19.md",
+      "source_sha256": "80789753588e7602ec10aec84ecc1e658ac0029ac3e536fee5da7e3780dd0f2f",
+      "published_sha256": "80789753588e7602ec10aec84ecc1e658ac0029ac3e536fee5da7e3780dd0f2f",
+      "bytes": 4825,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/05_电脑端逻辑模拟_测试记录.md",
+      "path": "docs/history/planning/05_电脑端逻辑模拟_测试记录.md",
+      "source_sha256": "ad74d3571df8e4f76b42e95a763ff80cddbf14619e4eda44da99f23fc831560e",
+      "published_sha256": "ad74d3571df8e4f76b42e95a763ff80cddbf14619e4eda44da99f23fc831560e",
+      "bytes": 1441,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/GitHub类似项目筛选_2026-09-16.md",
+      "path": "docs/history/planning/GitHub类似项目筛选_2026-09-16.md",
+      "source_sha256": "0e3d3a27e6ddae722d9a3af295a7a46e8b0f39df2abdeea877d07f30d2354aac",
+      "published_sha256": "0e3d3a27e6ddae722d9a3af295a7a46e8b0f39df2abdeea877d07f30d2354aac",
+      "bytes": 6461,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/PCB改版研究结论_V1.md",
+      "path": "docs/history/planning/PCB改版研究结论_V1.md",
+      "source_sha256": "3b100ade363f923fb4a89cfcdd93dcebdd4e823715a9a6ee9fad577a32e6d70f",
+      "published_sha256": "3b100ade363f923fb4a89cfcdd93dcebdd4e823715a9a6ee9fad577a32e6d70f",
+      "bytes": 8399,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/智能台灯_系统框图与原理图审查_V1.md",
+      "path": "docs/history/planning/智能台灯_系统框图与原理图审查_V1.md",
+      "source_sha256": "a713576546075a2efbb82274e9527e0948d27eadb98e8e21353c73acebcb7dcc",
+      "published_sha256": "a713576546075a2efbb82274e9527e0948d27eadb98e8e21353c73acebcb7dcc",
+      "bytes": 6733,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/智能台灯_裸机软件设计_V1.0.md",
+      "path": "docs/history/planning/智能台灯_裸机软件设计_V1.0.md",
+      "source_sha256": "131a26ca7399596987071611cd7a8f72559750c6e17131118954ce32acd8a39c",
+      "published_sha256": "131a26ca7399596987071611cd7a8f72559750c6e17131118954ce32acd8a39c",
+      "bytes": 21595,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/智能台灯_项目功能需求_V1.1.md",
+      "path": "docs/history/planning/智能台灯_项目功能需求_V1.1.md",
+      "source_sha256": "54db9daf05fb85f6c1cbb2d05aef290181f8fb24e15e1876fdb7efda50c7f686",
+      "published_sha256": "54db9daf05fb85f6c1cbb2d05aef290181f8fb24e15e1876fdb7efda50c7f686",
+      "bytes": 6933,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/未解决问题台账.md",
+      "path": "docs/history/planning/未解决问题台账.md",
+      "source_sha256": "2a90acf90f9fb73ee3ac18a63f5f5109ef51a8f9b78f1a844a7fca73d6b34577",
+      "published_sha256": "2a90acf90f9fb73ee3ac18a63f5f5109ef51a8f9b78f1a844a7fca73d6b34577",
+      "bytes": 19126,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/项目总览与对话索引.md",
+      "path": "docs/history/planning/项目总览与对话索引.md",
+      "source_sha256": "956ecfd1bda35763babdb8dad89dcab0d96bd2a3e18e09e35d612194cf61454e",
+      "published_sha256": "956ecfd1bda35763babdb8dad89dcab0d96bd2a3e18e09e35d612194cf61454e",
+      "bytes": 14237,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/智能台灯_系统框图_V1.svg",
+      "path": "docs/history/planning/智能台灯_系统框图_V1.svg",
+      "source_sha256": "e27f35d2951c2dceba17dcd86ababdbffcaa63d7c5912751eed4d900e210dfda",
+      "published_sha256": "e27f35d2951c2dceba17dcd86ababdbffcaa63d7c5912751eed4d900e210dfda",
+      "bytes": 4279,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/superpowers/specs/2026-09-12-lamp-control-simulation-design.md",
+      "path": "docs/history/specs/2026-09-12-lamp-control-simulation-design.md",
+      "source_sha256": "5788b375ace8b258557377f4590aa1a97cab6dfc7b6e2b8f8ecdfdbbf4703c06",
+      "published_sha256": "5788b375ace8b258557377f4590aa1a97cab6dfc7b6e2b8f8ecdfdbbf4703c06",
+      "bytes": 8620,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/superpowers/specs/2026-09-19-智能台灯测试机系统图与原理图设计.md",
+      "path": "docs/history/specs/2026-09-19-智能台灯测试机系统图与原理图设计.md",
+      "source_sha256": "24e376d2328b6de0ac20706d4793dd6f37aaf58457f8332ecc9dd0a207e067b6",
+      "published_sha256": "24e376d2328b6de0ac20706d4793dd6f37aaf58457f8332ecc9dd0a207e067b6",
+      "bytes": 10389,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/12_测试与答辩包装/测试方案与数据说明.md",
+      "path": "docs/history/testing-materials/测试方案与数据说明.md",
+      "source_sha256": "9361c9d5f99e91fd5911cfaa7304af12e5b7a13f9fc4a1ce445eeb8e8a4680b6",
+      "published_sha256": "9361c9d5f99e91fd5911cfaa7304af12e5b7a13f9fc4a1ce445eeb8e8a4680b6",
+      "bytes": 5722,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/12_测试与答辩包装/演示视频脚本.md",
+      "path": "docs/history/testing-materials/演示视频脚本.md",
+      "source_sha256": "d662c3d3e70b4c940e61308f27f5f26c0385a2ad8b94dcd7621a2423f3564759",
+      "published_sha256": "d662c3d3e70b4c940e61308f27f5f26c0385a2ad8b94dcd7621a2423f3564759",
+      "bytes": 2972,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/12_测试与答辩包装/答辩证据清单.md",
+      "path": "docs/history/testing-materials/答辩证据清单.md",
+      "source_sha256": "306b6eca4005d83621533d31298299057f37e5691140b0cf7994bf00cc09c78b",
+      "published_sha256": "306b6eca4005d83621533d31298299057f37e5691140b0cf7994bf00cc09c78b",
+      "bytes": 2149,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/docs/12_测试与答辩包装/论文项目描述.md",
+      "path": "docs/history/testing-materials/论文项目描述.md",
+      "source_sha256": "851926d296e875be8727eec48612fb8ecfa381030ab76ea226eb0bed4861a3c4",
+      "published_sha256": "851926d296e875be8727eec48612fb8ecfa381030ab76ea226eb0bed4861a3c4",
+      "bytes": 6661,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/deliverables/原理图画板交接/PCB2修复后规则检查.json",
+      "path": "hardware/history/early-pcb2-checks/PCB2修复后规则检查.json",
+      "source_sha256": "510cb82bd90cc5b4d9bdfc395667eee32891aa8c21b424150812d8e6bcca1909",
+      "published_sha256": "510cb82bd90cc5b4d9bdfc395667eee32891aa8c21b424150812d8e6bcca1909",
+      "bytes": 62199,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/deliverables/原理图画板交接/PCB2最新规则检查.json",
+      "path": "hardware/history/early-pcb2-checks/PCB2最新规则检查.json",
+      "source_sha256": "b34378808a8525f19521fd5c7a782aefc204c7ba69fde072da39b808cf41fb0f",
+      "published_sha256": "b34378808a8525f19521fd5c7a782aefc204c7ba69fde072da39b808cf41fb0f",
+      "bytes": 256,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/deliverables/原理图画板交接/PCB2规则检查.json",
+      "path": "hardware/history/early-pcb2-checks/PCB2规则检查.json",
+      "source_sha256": "213a564d5a61c3dffa960a9195ecd47628f850d50dab69760ab7db257c1e8bd9",
+      "published_sha256": "213a564d5a61c3dffa960a9195ecd47628f850d50dab69760ab7db257c1e8bd9",
+      "bytes": 48091,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/deliverables/原理图画板交接/PCB2问题清单.csv",
+      "path": "hardware/history/early-pcb2-checks/PCB2问题清单.csv",
+      "source_sha256": "aa16a6f257eb58cde872e8063a182ea0e5176f72d020420a272cb90f5d2c6109",
+      "published_sha256": "aa16a6f257eb58cde872e8063a182ea0e5176f72d020420a272cb90f5d2c6109",
+      "bytes": 3744,
+      "transformation": "none"
+    },
+    {
+      "source": "project-workspace/data/智能台灯_测试数据采集模板.csv",
+      "path": "data/templates/智能台灯_测试数据采集模板.csv",
+      "source_sha256": "64a64918555c5069575a0ad768fe89a34af05b296bab80adf1aa4c4a77303b8a",
+      "published_sha256": "64a64918555c5069575a0ad768fe89a34af05b296bab80adf1aa4c4a77303b8a",
+      "bytes": 306,
+      "transformation": "none"
+    },
+    {
+      "source": "local-supplied-bom/BOM_DeskLamp_R55_DFU_PCB2_55_2026-11-28.xlsx",
+      "path": "hardware/pcb2_55/supplied-bom/BOM_DeskLamp_R55_DFU_PCB2_55_2026-11-28.xlsx",
+      "source_sha256": "1ca67e811ebcc19cdbd49d430e14159f1e104af1468c2120de234fb0ab30dfbf",
+      "published_sha256": "1ca67e811ebcc19cdbd49d430e14159f1e104af1468c2120de234fb0ab30dfbf",
+      "bytes": 9236,
+      "transformation": "none"
+    }
+  ]
+}

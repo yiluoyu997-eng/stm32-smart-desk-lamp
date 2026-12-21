@@ -1,0 +1,10 @@
+test_core_files_exist (test_firmware_contract.FirmwareContractTests.test_core_files_exist) ... ok
+test_core_has_no_stm32_or_hal_dependency (test_firmware_contract.FirmwareContractTests.test_core_has_no_stm32_or_hal_dependency) ... ok
+test_first_release_explicitly_defers_voice_and_bluetooth (test_firmware_contract.FirmwareContractTests.test_first_release_explicitly_defers_voice_and_bluetooth) ... ok
+test_frozen_pin_contract (test_firmware_contract.FirmwareContractTests.test_frozen_pin_contract) ... ok
+test_keil_project_targets_f411_and_builds_hex (test_firmware_contract.FirmwareContractTests.test_keil_project_targets_f411_and_builds_hex) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK

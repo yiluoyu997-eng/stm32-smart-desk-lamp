@@ -1,0 +1,2 @@
+run_id,sample_source,scenario,time_s,ambient_lux,desk_lux,target_lux,presence,mode,state,pwm_warm_pct,pwm_cool_pct,fault_code,pass_flag,firmware_version,hardware_version,notes
+填写唯一编号,实测,填写用例名称,,,,,有人,AUTO,OFF,,,NONE,待判定,填写版本,填写版本,缺测留空并说明

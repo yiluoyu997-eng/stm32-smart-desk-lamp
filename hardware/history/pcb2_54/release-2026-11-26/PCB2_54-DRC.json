@@ -1,0 +1,53 @@
+{
+  "document": {
+    "itemType": "PCB",
+    "uuid": "4f212e8fb5bb87f0",
+    "name": "PCB2_54",
+    "parentProjectUuid": "1fe22429106ff7b0924dcc5f2589b23eaf3f14bd5503dd04b149e1fe189b38cb"
+  },
+  "pours": 1,
+  "save": true,
+  "strict": [],
+  "ratlines": {
+    "items": [],
+    "hasMore": false,
+    "total": 0
+  },
+  "details": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1795692137210,
+    "groups": [
+      {
+        "name": "Clearance Error",
+        "count": 0
+      },
+      {
+        "name": "Clearance Error in the same footprint",
+        "count": 0
+      },
+      {
+        "name": "Physical Error",
+        "count": 0
+      },
+      {
+        "name": "Differential Pair Error",
+        "count": 0
+      },
+      {
+        "name": "Connection Error",
+        "count": 0
+      },
+      {
+        "name": "Netlist Error",
+        "count": 0
+      },
+      {
+        "name": "Creepage Error",
+        "count": 0
+      }
+    ]
+  }
+}

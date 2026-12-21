@@ -1,0 +1,4 @@
+{
+  "test": "After user re-soldering, read-only OLED and MCU status",
+  "error": "Error: Target not detected. Check connection to target. Potentially reduce debug clock."
+}

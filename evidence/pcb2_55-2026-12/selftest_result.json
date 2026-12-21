@@ -1,0 +1,12 @@
+{
+  "identity": {
+    "cpuid": 1091551809,
+    "device_id": 268461105,
+    "flash_kb": 512
+  },
+  "backup": "[local path omitted]/flash_backup_20261130_235444.bin",
+  "backup_sha256": "043e238a765f7cfbc62596a50e53c8ffb6b188a99357b0ebede251725d67589f",
+  "backup_all_ff": true,
+  "verified_flash_bytes": 364,
+  "firmware_sha256": "de7a2137d74b38bcd1346f2701790bdc6371157d896db96e9b7cb959803ae129"
+}

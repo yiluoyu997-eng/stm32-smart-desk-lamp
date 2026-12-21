@@ -1,0 +1,20 @@
+{
+  "initial": {
+    "SCL": 1,
+    "SDA": 1
+  },
+  "released": {
+    "SCL": 1,
+    "SDA": 1
+  },
+  "after_recovery": {
+    "SCL": 1,
+    "SDA": 0
+  },
+  "addresses": {},
+  "error": "Bus is not idle, address probe skipped",
+  "final": {
+    "SCL": 1,
+    "SDA": 0
+  }
+}

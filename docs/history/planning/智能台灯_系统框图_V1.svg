@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="880" viewBox="0 0 1400 880">
+  <style>
+    .title{font:700 30px 'Microsoft YaHei',sans-serif;fill:#18212f}.sub{font:16px 'Microsoft YaHei',sans-serif;fill:#4b5563}.box{fill:#f8fafc;stroke:#334155;stroke-width:2;rx:14}.core{fill:#dbeafe;stroke:#1d4ed8;stroke-width:3;rx:18}.power{fill:#fef3c7;stroke:#b45309;stroke-width:2;rx:14}.load{fill:#dcfce7;stroke:#15803d;stroke-width:2;rx:14}.optional{fill:#f3e8ff;stroke:#7e22ce;stroke-width:2;stroke-dasharray:9 6;rx:14}.t{font:700 20px 'Microsoft YaHei',sans-serif;fill:#111827;text-anchor:middle}.s{font:15px 'Microsoft YaHei',sans-serif;fill:#374151;text-anchor:middle}.line{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arrow)}.pwr{stroke:#b45309;stroke-width:3;fill:none;marker-end:url(#arrowP)}.note{font:14px 'Microsoft YaHei',sans-serif;fill:#7c2d12}.legend{font:15px 'Microsoft YaHei',sans-serif;fill:#374151}
+  </style>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 Z" fill="#475569"/></marker><marker id="arrowP" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 Z" fill="#b45309"/></marker></defs>
+  <text x="700" y="48" class="title" text-anchor="middle">基于 STM32 的自适应智能台灯 — 系统框图 V1</text>
+  <text x="700" y="76" class="sub" text-anchor="middle">审查基线：12 V 外置适配器；STM32 为唯一决策中心；虚线模块尚未完成具体选型</text>
+
+  <rect x="535" y="325" width="330" height="200" class="core"/><text x="700" y="375" class="t">STM32F103RCT6</text><text x="700" y="410" class="s">唯一控制与决策中心</text><text x="700" y="440" class="s">UART / I²C / SPI / GPIO</text><text x="700" y="470" class="s">TIM4_CH1、TIM4_CH2 双路 PWM</text>
+
+  <rect x="65" y="145" width="270" height="110" class="box"/><text x="200" y="188" class="t">LD2410C</text><text x="200" y="221" class="s">人员存在 · UART</text>
+  <rect x="65" y="330" width="270" height="110" class="box"/><text x="200" y="373" class="t">BH1750</text><text x="200" y="406" class="s">桌面照度 · I²C</text>
+  <rect x="65" y="515" width="270" height="110" class="box"/><text x="200" y="558" class="t">本地按键</text><text x="200" y="591" class="s">模式/开关/亮度 · GPIO</text>
+
+  <rect x="1065" y="130" width="270" height="125" class="load"/><text x="1200" y="170" class="t">暖白 LED 支路</text><text x="1200" y="203" class="s">12 V + 恒流/限流 + MOSFET</text><text x="1200" y="229" class="s">PWM 调光</text>
+  <rect x="1065" y="285" width="270" height="125" class="load"/><text x="1200" y="325" class="t">冷白 LED 支路</text><text x="1200" y="358" class="s">12 V + 恒流/限流 + MOSFET</text><text x="1200" y="384" class="s">PWM 调光</text>
+  <rect x="1065" y="455" width="270" height="95" class="optional"/><text x="1200" y="491" class="t">显示屏</text><text x="1200" y="523" class="s">SPI 或 I²C · 型号待定</text>
+  <rect x="1065" y="580" width="270" height="95" class="optional"/><text x="1200" y="616" class="t">蓝牙 / 语音 / RTC</text><text x="1200" y="648" class="s">UART / UART / I²C · 型号待定</text>
+
+  <rect x="425" y="690" width="550" height="125" class="power"/><text x="700" y="727" class="t">电源树（器件与额定值待硬件阶段确认）</text><text x="700" y="758" class="s">外置 12 V DC → 输入保护 → 12 V LED</text><text x="700" y="788" class="s">12 V → 5 V 降压 → 雷达/可选模块；5 V → 3.3 V → MCU/传感器</text>
+
+  <path d="M335 200 H455 V365 H535" class="line"/><path d="M335 385 H535" class="line"/><path d="M335 570 H455 V485 H535" class="line"/>
+  <path d="M865 375 H965 V193 H1065" class="line"/><path d="M865 420 H965 V348 H1065" class="line"/><path d="M865 455 H1015 V503 H1065" class="line"/><path d="M865 485 H960 V628 H1065" class="line"/>
+  <path d="M700 690 V525" class="pwr"/><path d="M975 752 H1015 V350 H1065" class="pwr"/><path d="M425 752 H370 V200 H335" class="pwr"/>
+  <text x="70" y="855" class="legend">实线框：需求中已明确的功能器件/链路　　虚线框：功能已确认但具体器件未确认　　橙色线：供电　　灰色线：信号/控制</text>
+</svg>

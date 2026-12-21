@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1800" viewBox="0 0 3000 1800"><rect width="100%" height="100%" fill="#f2f5f9"/>
+<rect x="20" y="20" width="2960" height="1760" rx="14" fill="#fff" stroke="#9caabd" stroke-width="2.5"/>
+<text x="55" y="72" font-family="Microsoft YaHei,Arial,sans-serif" font-size="40" fill="#183452" text-anchor="start" font-weight="700">PCB2_55 智能台灯｜整机完整电路图</text>
+<text x="58" y="108" font-family="Microsoft YaHei,Arial,sans-serif" font-size="19" fill="#5b6c81" text-anchor="start" font-weight="400">按 PCB55 网络表与 BOM 整理：12V 输入 → 电源选择/转换 → STM32 控制 → 冷暖灯带输出</text>
+<text x="2940" y="72" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#64748b" text-anchor="end" font-weight="400">R55 · 2026-11-27</text>
+<rect x="48" y="140" width="2904" height="42" rx="14" fill="#eaf0f8" stroke="#eaf0f8" stroke-width="2.5"/>
+<text x="64" y="169" font-family="Microsoft YaHei,Arial,sans-serif" font-size="23" fill="#1e3d61" text-anchor="start" font-weight="700">① 从 12V 输入到灯带与板载电源</text>
+<rect x="62" y="220" width="220" height="126" rx="14" fill="#fffaf0" stroke="#dfca91" stroke-width="2.5"/>
+<text x="78" y="252" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">H12 · 12V 输入</text>
+<text x="78" y="282" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">1 VIN_12V</text>
+<text x="78" y="308" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">2 GND</text>
+<rect x="330" y="220" width="220" height="126" rx="14" fill="#fff7f4" stroke="#e2a99b" stroke-width="2.5"/>
+<text x="346" y="252" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">F1 · 保险丝</text>
+<text x="346" y="282" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">mSMD075-33V</text>
+<text x="346" y="308" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">自恢复 0.75A</text>
+<rect x="598" y="220" width="220" height="126" rx="14" fill="#fff7f4" stroke="#e2a99b" stroke-width="2.5"/>
+<text x="614" y="252" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">D1 · SS34</text>
+<text x="614" y="282" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">A ← VIN_FUSED</text>
+<text x="614" y="308" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">K → LED_12V</text>
+<path d="M282 274L330 274" fill="none" stroke="#b3482c" stroke-width="5" stroke-linecap="round"/>
+<text x="307" y="254" font-family="Microsoft YaHei,Arial,sans-serif" font-size="13" fill="#a3442c" text-anchor="middle" font-weight="700">VIN_12V</text>
+<path d="M550 274L598 274" fill="none" stroke="#b3482c" stroke-width="5" stroke-linecap="round"/>
+<text x="574" y="254" font-family="Microsoft YaHei,Arial,sans-serif" font-size="13" fill="#a3442c" text-anchor="middle" font-weight="700">VIN_FUSED</text>
+<path d="M818 274L861 274" fill="none" stroke="#b3482c" stroke-width="5" stroke-linecap="round"/>
+<text x="839" y="254" font-family="Microsoft YaHei,Arial,sans-serif" font-size="14" fill="#a3442c" text-anchor="middle" font-weight="700">LED_12V</text>
+<polyline points="861,274 861,202 2774,202 2774,220" fill="none" stroke="#b3482c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1830" y="188" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#a3442c" text-anchor="middle" font-weight="700">LED_12V 母线</text>
+<rect x="2650" y="220" width="250" height="126" rx="14" fill="#fffaf0" stroke="#dfca91" stroke-width="2.5"/>
+<text x="2666" y="252" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">H11-1 · 灯带公共正极</text>
+<text x="2666" y="282" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">LED_12V → +12V</text>
+<rect x="875" y="232" width="520" height="360" rx="14" fill="#f8fbff" stroke="#aabed8" stroke-width="2.5"/>
+<text x="891" y="264" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">U4 · SY8113BADC：12V → 5V</text>
+<text x="891" y="294" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">输入 IN/EN：LED_12V</text>
+<text x="891" y="320" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">GND：GND</text>
+<text x="891" y="346" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">LX：BUCK_LX_5V → L3 4.7µH</text>
+<text x="891" y="372" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">输出：BUCK_5V</text>
+<text x="891" y="398" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">BS：C18 100nF 接开关节点</text>
+<text x="891" y="424" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">FB：R14 73.2k / R15 10k 分压</text>
+<text x="891" y="450" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">C19：输入 10µF；C20/C21：输出各22µF</text>
+<path d="M861 274L875 274" fill="none" stroke="#b3482c" stroke-width="5" stroke-linecap="round"/>
+<path d="M1395 422L1445 422" fill="none" stroke="#b47b19" stroke-width="4" stroke-linecap="round"/>
+<rect x="1445" y="370" width="155" height="104" rx="14" fill="#fff" stroke="#b9c6d6" stroke-width="2.5"/>
+<text x="1461" y="402" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">L3 · 4.7µH</text>
+<text x="1461" y="432" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">BUCK_LX_5V</text>
+<text x="1461" y="458" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">→ BUCK_5V</text>
+<path d="M1600 422L1640 422" fill="none" stroke="#13824e" stroke-width="5" stroke-linecap="round"/>
+<rect x="1640" y="374" width="192" height="100" rx="14" fill="#f1faf5" stroke="#9dc6aa" stroke-width="2.5"/>
+<text x="1656" y="406" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">BUCK_5V</text>
+<text x="1656" y="436" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">板载 5V 输出</text>
+<text x="1656" y="462" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">C20、C21 各22µF</text>
+<rect x="1855" y="232" width="330" height="360" rx="14" fill="#f8fbff" stroke="#aabed8" stroke-width="2.5"/>
+<text x="1871" y="264" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">H13 · 3针选择跳帽</text>
+<text x="1871" y="294" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">1 = BUCK_5V（板载12V降压）</text>
+<text x="1871" y="320" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">2 = USB-5V（送 U3）</text>
+<text x="1871" y="346" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">3 = USB_SW_5V（来自 USB）</text>
+<text x="1871" y="372" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">跳帽 1–2 或 2–3，二选一</text>
+<text x="1871" y="398" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">两种供电不可同时接通</text>
+<polyline points="1832,422 1832,320 1855,320" fill="none" stroke="#13824e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1842" y="305" font-family="Microsoft YaHei,Arial,sans-serif" font-size="13" fill="#13824e" text-anchor="middle" font-weight="700">BUCK_5V → H13-1</text>
+<rect x="2210" y="232" width="390" height="132" rx="14" fill="#f1faf5" stroke="#9dc6aa" stroke-width="2.5"/>
+<text x="2226" y="264" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">USB1 VBUS → U1</text>
+<text x="2226" y="294" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">USB_RAW → U1 IN/EN；C11 10µF → GND</text>
+<text x="2226" y="320" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">U1 SY6280AAC OUT=USB_SW_5V</text>
+<text x="2226" y="346" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">ISET → R4 6.8kΩ → GND</text>
+<polyline points="2405,364 2405,410 2185,410" fill="none" stroke="#13824e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="2285" y="398" font-family="Microsoft YaHei,Arial,sans-serif" font-size="13" fill="#13824e" text-anchor="middle" font-weight="700">USB_SW_5V → H13-3</text>
+<rect x="2210" y="450" width="390" height="142" rx="14" fill="#f1faf5" stroke="#9dc6aa" stroke-width="2.5"/>
+<text x="2226" y="482" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">USB-5V 电源节点</text>
+<text x="2226" y="512" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">H13-2 → U3 IN/EN</text>
+<text x="2226" y="538" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">C12、C15 各 10µF → GND</text>
+<polyline points="2185,422 2195,422 2195,450" fill="none" stroke="#13824e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2210,505 2170,505 2170,680 1765,680" fill="none" stroke="#13824e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1950" y="665" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" fill="#13824e" text-anchor="middle" font-weight="700">USB-5V</text>
+<rect x="1180" y="620" width="590" height="142" rx="14" fill="#f8fbff" stroke="#aabed8" stroke-width="2.5"/>
+<text x="1196" y="652" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">U3 · SY8113BADC：5V → 3.3V</text>
+<text x="1196" y="682" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">IN/EN ← USB-5V；LX → L2 4.7µH → 3V3</text>
+<text x="1196" y="708" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">FB：R8 453kΩ / R9 100kΩ；BS：C14 100nF</text>
+<text x="1196" y="734" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">C16、C17：各 22µF；C13：3V3 10µF</text>
+<path d="M1770 680L1807 680" fill="none" stroke="#176baa" stroke-width="5" stroke-linecap="round"/>
+<rect x="1807" y="632" width="230" height="98" rx="14" fill="#f1faf5" stroke="#9dc6aa" stroke-width="2.5"/>
+<text x="1823" y="664" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">3V3 母线</text>
+<text x="1823" y="694" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">U2 + 传感器接口</text>
+<polyline points="2037,680 2060,680 2060,620" fill="none" stroke="#176baa" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="48" y="805" width="2904" height="42" rx="14" fill="#eaf0f8" stroke="#eaf0f8" stroke-width="2.5"/>
+<text x="64" y="834" font-family="Microsoft YaHei,Arial,sans-serif" font-size="23" fill="#1e3d61" text-anchor="start" font-weight="700">② USB‑C、主控、外部接口与灯带开关</text>
+<rect x="62" y="870" width="620" height="330" rx="14" fill="#f8fbff" stroke="#aabed8" stroke-width="2.5"/>
+<text x="78" y="902" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">USB1 Type‑C / U5 保护</text>
+<text x="78" y="932" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">VBUS×2 → USB_RAW</text>
+<text x="78" y="958" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">CC1 → R3 5.1kΩ → GND</text>
+<text x="78" y="984" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">CC2 → R2 5.1kΩ → GND</text>
+<text x="78" y="1010" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">DP1/DP2 → USB_DP；DM1/DM2 → USB_DM</text>
+<text x="78" y="1036" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">U5 USBLC6‑2SC6：DP/DM ESD → GND</text>
+<text x="78" y="1062" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">PA12 ← USB_DP；PA11 ← USB_DM</text>
+<text x="78" y="1088" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">USB 外壳/地脚 → GND</text>
+<rect x="62" y="1220" width="620" height="175" rx="14" fill="#fffdf4" stroke="#e1d69c" stroke-width="2.5"/>
+<text x="78" y="1252" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">Type‑C 下载操作</text>
+<text x="78" y="1282" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">H13 选 2–3（USB供电），按住 BOOT，按放 RESET，</text>
+<text x="78" y="1308" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">释放 BOOT；STM32CubeProgrammer 选择 USB / DFU。</text>
+<text x="78" y="1334" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">H1 同时保留 SWD：3V3、SWDIO、SWCLK、GND、NRST。</text>
+<rect x="708" y="870" width="760" height="525" rx="14" fill="#f8fbff" stroke="#aabed8" stroke-width="2.5"/>
+<text x="724" y="902" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">U2 · STM32F411RET6（LQFP‑64）</text>
+<text x="724" y="932" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">供电：所有 VDD/VDDA/VBAT → 3V3；VSS/VSSA → GND</text>
+<text x="724" y="958" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">USB：PA11=USB_DM，PA12=USB_DP</text>
+<text x="724" y="984" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">冷暖 PWM：PC8=LED_CW_PWM，PC9=LED_WW_PWM</text>
+<text x="724" y="1010" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">I²C：PB8=SCL，PB9=SDA；R6/R7 各4.7kΩ上拉</text>
+<text x="724" y="1036" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">编码器：PA0=ENC_A，PA1=ENC_B，PB0=ENC_SW</text>
+<text x="724" y="1062" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">雷达：PC0=RADAR_OUT；PA2/PA3=雷达串口</text>
+<text x="724" y="1088" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">调试串口：PC6=MCU_TX，PC7=MCU_RX</text>
+<text x="724" y="1114" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">SWD：PA13=SWDIO，PA14=SWCLK；PB1=RTC_INT</text>
+<text x="724" y="1140" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">时钟：PH0=HSE_IN；PH1=HSE_OUT；Y1=8MHz</text>
+<text x="724" y="1166" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">C22/C23 各18pF到GND；C1、C3–C6、C10=100nF</text>
+<text x="724" y="1192" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">C2=1µF；C8=4.7µF接3V3；C7=4.7µF接VCAP_1</text>
+<text x="724" y="1218" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">Reset：SW1拉低NRST，C9 100nF；BOOT：SW2拉高</text>
+<text x="724" y="1244" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">R1、R16 各10kΩ分别下拉 BOOT0、PB2/BOOT1</text>
+<rect x="1492" y="870" width="650" height="330" rx="14" fill="#fbfcfe" stroke="#c5d0dd" stroke-width="2.5"/>
+<text x="1508" y="902" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">外接传感器/控制接口</text>
+<text x="1508" y="932" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">H1 SWD 5P：3V3 / SWDIO / SWCLK / GND / NRST</text>
+<text x="1508" y="958" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">H2/H3/H5/H6 I²C 4P：3V3 / GND / SCL / SDA</text>
+<text x="1508" y="984" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">H4 UART 4P：3V3 / GND / MCU_TX / MCU_RX</text>
+<text x="1508" y="1010" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">H7 编码器 5P：3V3 / GND / ENC_A / ENC_B / ENC_SW</text>
+<text x="1508" y="1036" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">H8 雷达 3P：USB-5V / GND / RADAR_OUT</text>
+<text x="1508" y="1062" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">H9 雷达 UART 2P：RADAR_MCU_TX / RADAR_MCU_RX</text>
+<text x="1508" y="1088" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">H10 RTC 2P：RTC_INT / GND</text>
+<rect x="1492" y="1220" width="650" height="175" rx="14" fill="#f1faf5" stroke="#9dc6aa" stroke-width="2.5"/>
+<text x="1508" y="1252" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">I²C 上拉网络</text>
+<text x="1508" y="1282" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">R6=4.7kΩ：3V3 → I2C_SCL</text>
+<text x="1508" y="1308" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">R7=4.7kΩ：3V3 → I2C_SDA</text>
+<text x="1508" y="1334" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">H2/H3/H5/H6 并接在同一条 I²C 总线上。</text>
+<rect x="2166" y="870" width="770" height="170" rx="14" fill="#fffaf0" stroke="#dfca91" stroke-width="2.5"/>
+<text x="2182" y="902" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">H11 · 双色灯带 3P</text>
+<text x="2182" y="932" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">1 = LED_12V → 灯带共阳 +12V</text>
+<text x="2182" y="958" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">2 = LED_CW_NEG → 冷光负极</text>
+<text x="2182" y="984" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">3 = LED_WW_NEG → 暖光负极</text>
+<rect x="2166" y="1060" width="770" height="160" rx="14" fill="#f8fbff" stroke="#aabed8" stroke-width="2.5"/>
+<text x="2182" y="1092" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">冷光低边开关 Q1</text>
+<text x="2182" y="1122" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">U2 PC8 / LED_CW_PWM → R10 100Ω → Q1 Gate</text>
+<text x="2182" y="1148" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">R12 10kΩ：Gate 下拉 GND；Q1 Source → GND</text>
+<text x="2182" y="1174" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">Q1 Drain → LED_CW_NEG → H11-2</text>
+<rect x="2166" y="1240" width="770" height="160" rx="14" fill="#f8fbff" stroke="#aabed8" stroke-width="2.5"/>
+<text x="2182" y="1272" font-family="Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#1f3b5d" text-anchor="start" font-weight="700">暖光低边开关 Q2</text>
+<text x="2182" y="1302" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">U2 PC9 / LED_WW_PWM → R11 100Ω → Q2 Gate</text>
+<text x="2182" y="1328" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">R13 10kΩ：Gate 下拉 GND；Q2 Source → GND</text>
+<text x="2182" y="1354" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#53647a" text-anchor="start" font-weight="400">Q2 Drain → LED_WW_NEG → H11-3</text>
+<rect x="62" y="1450" width="2874" height="188" rx="14" fill="#fffdf4" stroke="#e1d69c" stroke-width="2.5"/>
+<text x="84" y="1488" font-family="Microsoft YaHei,Arial,sans-serif" font-size="20" fill="#7b4f0b" text-anchor="start" font-weight="700">工作时电流路径</text>
+<text x="84" y="1525" font-family="Microsoft YaHei,Arial,sans-serif" font-size="17" fill="#53647a" text-anchor="start" font-weight="400">主供电：12V → H12 → F1 → D1 → LED_12V；LED_12V 同时供 U4（板载 5V）与 H11 灯带正极。</text>
+<text x="84" y="1558" font-family="Microsoft YaHei,Arial,sans-serif" font-size="17" fill="#53647a" text-anchor="start" font-weight="400">逻辑供电：BUCK_5V 或 USB_SW_5V 经 H13 选一路形成 USB-5V → U3 → L2 → 3V3 → STM32/接口。</text>
+<text x="84" y="1591" font-family="Microsoft YaHei,Arial,sans-serif" font-size="17" fill="#53647a" text-anchor="start" font-weight="400">灯带回路：+12V → 灯带冷/暖 LED → 对应负极 → Q1/Q2 漏极 → 源极 GND；PC8/PC9 PWM 控制亮度。</text>
+<text x="84" y="1624" font-family="Microsoft YaHei,Arial,sans-serif" font-size="17" fill="#8a4f0c" text-anchor="start" font-weight="400">制板前注意：确认 H11 实际线序与灯带额定电流；F1 标称 0.75A，不能直接当作允许持续负载电流。</text>
+<text x="2940" y="1742" font-family="Microsoft YaHei,Arial,sans-serif" font-size="14" fill="#64748b" text-anchor="end" font-weight="400">图示为 PCB55 网络连接汇总；打板前复核器件数据手册、端子线序、功率与温升。</text>
+</svg>

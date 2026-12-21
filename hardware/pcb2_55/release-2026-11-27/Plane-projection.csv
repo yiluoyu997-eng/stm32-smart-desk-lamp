@@ -1,0 +1,7 @@
+﻿Net,Top_length_mm,Bottom_Gerber_region_under_top_centerline_percent_approx
+I2C_SCL,54.73,76.8
+I2C_SDA,71.23,75.8
+LED_CW_PWM,56.68,76.5
+LED_WW_PWM,51.09,83.3
+USB_DP,63.82,74.4
+USB_DM,63.31,71.0

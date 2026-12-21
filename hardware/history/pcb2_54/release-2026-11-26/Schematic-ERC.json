@@ -1,0 +1,31 @@
+{
+  "type": "warn",
+  "rule": "ATTRMATCHCODE",
+  "primitives": [
+    {
+      "primitiveId": "b39c2de6636ac1d2",
+      "sheet": "fb798397140c0657",
+      "name": "SW1($1I14)"
+    },
+    {
+      "primitiveId": "3b6aed4f3e8020a5",
+      "sheet": "fb798397140c0657",
+      "name": "U3($1I38)"
+    },
+    {
+      "primitiveId": "bc8cdb9ce4c174c4",
+      "sheet": "fb798397140c0657",
+      "name": "U1($1I47)"
+    },
+    {
+      "primitiveId": "879dbc8a320890c3",
+      "sheet": "a60235b09dd4b34f",
+      "name": "D1($2I21)"
+    },
+    {
+      "primitiveId": "c5a0e602bc5be972",
+      "sheet": "a60235b09dd4b34f",
+      "name": "U4($2I24)"
+    }
+  ]
+}

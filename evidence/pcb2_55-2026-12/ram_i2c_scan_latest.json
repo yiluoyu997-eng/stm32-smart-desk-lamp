@@ -1,0 +1,17 @@
+{
+  "time": "2026-12-02 21:11:29",
+  "operation": "RAM-only I2C address scan and OLED display; no Flash/option-byte writes",
+  "cold_boot_verified": false,
+  "voltage_V": 3.24221635883905,
+  "uid": [
+    "0x23004d",
+    "0x34375117",
+    "0x34363836"
+  ],
+  "previous_pc": "0x1fff15a4",
+  "flash_before_sha256": "a5efb4c6d7d81ed5f950e7e98005740b532a381ac7b7c88dd703a5468cdbefa3",
+  "ram_backup": "[local path omitted]/ram_before_scan_20261202_211130.bin",
+  "error": "TransferFaultError: Memory transfer fault (write) @ 0x20001440-0x200014ff",
+  "ram_program_launched": false,
+  "left_halted": true
+}

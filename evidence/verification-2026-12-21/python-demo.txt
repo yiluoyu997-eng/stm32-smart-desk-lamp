@@ -1,0 +1,11 @@
+     0s | 暗处有人，自动启动      | auto   | auto_lighting   | 人员=present | 目标= 80.0% | 实际=  0.0% | 故障=无              | 闹钟=否
+     4s | 渐亮             | auto   | auto_lighting   | 人员=present | 目标= 80.0% | 实际= 80.0% | 故障=无              | 闹钟=否
+    10s | 人员离开，进入待机      | auto   | vacancy_delay   | 人员=absent  | 目标= 10.0% | 实际= 10.0% | 故障=无              | 闹钟=否
+    30s | 雷达通信故障         | auto   | vacancy_delay   | 人员=unknown | 目标= 10.0% | 实际= 10.0% | 故障=LD2410         | 闹钟=否
+    50s | 恢复样本 1/3       | auto   | vacancy_delay   | 人员=unknown | 目标= 10.0% | 实际= 10.0% | 故障=LD2410         | 闹钟=否
+    51s | 恢复样本 2/3       | auto   | vacancy_delay   | 人员=unknown | 目标= 10.0% | 实际= 10.0% | 故障=LD2410         | 闹钟=否
+    52s | 恢复样本 3/3       | auto   | vacancy_delay   | 人员=absent  | 目标= 10.0% | 实际= 10.0% | 故障=无              | 闹钟=否
+   162s | 有效无人累计满 120 秒  | auto   | vacancy_delay   | 人员=absent  | 目标=  0.0% | 实际=  0.0% | 故障=无              | 闹钟=否
+   167s | 渐灭完成           | auto   | off             | 人员=absent  | 目标=  0.0% | 实际=  0.0% | 故障=无              | 闹钟=否
+   300s | 闹钟到点，呼吸提醒      | auto   | off             | 人员=absent  | 目标= 10.0% | 实际= 10.0% | 故障=无              | 闹钟=是
+   301s | 按键停止并恢复自动状态    | auto   | vacancy_delay   | 人员=absent  | 目标=  0.0% | 实际=  0.0% | 故障=无              | 闹钟=否

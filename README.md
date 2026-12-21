@@ -1,81 +1,71 @@
-# STM32 Smart Desk Lamp
+# 基于 STM32 的自适应智能台灯
 
-基于 STM32 的自适应智能台灯项目，目标是根据人员存在状态和桌面照度自动补光，并提供手动控制、平滑调光、故障降级和闹钟提醒。
+一体式桌面台灯毕业设计与硬件实践项目。STM32 负责人员检测、照度采集、冷暖双路调光和本地交互，后续扩展手机通信与离线语音。
 
-> **当前状态：软件控制逻辑已完成电脑端模拟和自动化测试；NUCLEO-F411RE的Keil工程骨架已通过编译与链接；开发板下载、传感器、灯具及整机尚未完成实物验证。**
+**整理日期：2026-12-21。当前处于开发板功能实验已开展、自制 PCB 首板排障阶段，整机尚未验收。** 本次整理只复核文件、运行离线测试与编译，没有新增实板测试。最新归档硬件调试记录为 2026-12-02。
 
-![电脑端台灯模拟器](docs/images/simulator-preview.png)
+## 从这里接手
 
-## 已经完成
+- [项目交接文档](docs/handoff.md)：现状、文件入口、运行方法、阻塞问题与接手顺序。
+- [完成情况与证据](docs/status.md)：区分模拟、本次复验、历史实测、用户报告和设计文件核查。
+- [硬件版本与引脚差异](docs/version-map.md)：NUCLEO-F411RE、PCB2_54、PCB2_55 和历史 F103 的对应关系。
+- [未解决问题](docs/issues.md)：硬件排障、实验固件偏差与模拟器缺陷。
+- [本次复核报告](docs/verification-2026-12-21.md)：测试、构建、哈希和归档检查结果。
+- [仓库目录与资料范围](docs/repository-map.md)：完整技术资料入口及未上传材料的原因。
 
-- 自动模式：明亮环境保持关灯，暗环境有人时自动补光；
-- 手动模式：用户亮度指令优先，传感器不覆盖手动设定；
-- 照度迟滞：使用 `250/350 lux` 双阈值，减少临界亮度附近反复开关；
-- 平滑调光：按虚拟时间渐亮和渐暗，不使用阻塞等待；
-- 人员离开：先降至 `10%` 待机亮度，有效无人累计 `120 s` 后关闭；
-- 传感器故障：BH1750 异常时冻结自动亮度，LD2410 异常时冻结无人计时；
-- 通信恢复：LD2410 连续收到3帧有效数据后恢复人员控制；
-- 闹钟提醒：支持单次/每日策略、呼吸亮度、按键停止和原状态恢复；
-- 自动化测试：23项测试覆盖配置、调光、模式、故障、闹钟和综合场景。
-- F411RE工程：Arm Compiler 6.24构建为AXF/HEX，当前骨架0错误、0警告；尚未下载到开发板。
+## 已有成果
 
-## 系统计划
+| 部分 | 已有成果 | 当前边界 |
+| --- | --- | --- |
+| 需求与模型 | 自动/手动、渐变、无人延时、故障降级、闹钟模型与离线界面 | 软件参数尚未完成实物标定；已发现闹钟边界缺陷 |
+| Python 模拟 | 完整源码、综合时间线、现有 23 项回归测试 | 现有测试通过不代表全部需求或真实硬件通过 |
+| NUCLEO-F411RE | 实验固件与 Keil 工程；下载、BH1750、LD2410、双色灯基础联动记录 | 快速测试程序尚未统一到产品状态机，正式 120 秒无人延时被实验分支绕过 |
+| 本地交互 | OLED、旋钮、提示音、温湿度与时间显示、外部供电运行的用户记录 | 精度、RTC 断电保时与长期稳定性尚待验收 |
+| PCB2_55 | 原生嘉立创EDA工程、原理图、BOM/CPL/Gerber、网表、核查报告及装配局部照片 | 文件一致不代表实板通过；SDA 持续低、冷启动与时钟问题未闭环 |
+| PCB2_55 诊断 | HSI 自检、OLED/I²C 与 RAM 扫描源码，历史 JSON 结果 | 独立诊断工程；不能替代台灯产品固件 |
+
+项目经历应按实际参与程度描述；AI 辅助生成、审核或调试不自动等于独立完成全部设计与固件。
+
+## 目标系统
 
 ```mermaid
 flowchart LR
-    P[LD2410 人员存在] --> MCU[STM32 统一决策]
-    L[BH1750 桌面照度] --> MCU
-    UI[按键 / 旋钮 / 手机 / 语音] --> MCU
-    MCU --> PWM[双路 PWM]
-    PWM --> LED[冷暖光 LED]
-    MCU --> OLED[OLED 状态显示]
+    Radar[人员存在检测] --> MCU[STM32 统一决策]
+    Lux[桌面照度采集] --> MCU
+    Local[旋钮 按键] --> MCU
+    Link[手机通信 离线语音 待实现] --> MCU
+    MCU --> PWM[冷暖双路 PWM]
+    PWM --> LED[12V 双色灯带]
+    MCU --> Display[OLED 状态显示]
+    RTC[RTC 温湿度] --> MCU
 ```
 
-当前仓库中的 Python 模拟器对应上图的“统一决策”部分，用确定性输入验证状态机和异常策略。传感器驱动、PWM 输出和通信将在 STM32 开发板阶段替换为真实外设。
+保留一体式台灯形态，优先完成稳定裸机功能与自制板排障。无线分体旋钮、视觉 AI、云端对话和 FreeRTOS 不作为当前已经完成的功能。
 
-## 快速运行
+## 快速运行模拟器
 
-需要 Python 3，不依赖第三方 Python 包。
+使用 Python 3.10 或更新版本，无需第三方 Python 包：
 
 ```powershell
-cd simulator
-python run_demo.py
+git clone https://github.com/yiluoyu997-eng/stm32-smart-desk-lamp.git
+cd stm32-smart-desk-lamp/simulator
 python -m unittest discover -s tests -v
+python run_demo.py
 ```
 
-Windows 也可以双击：
+Windows 可双击 `simulator/open_ui.cmd` 打开离线图形界面；测试和演示分别使用 `run_tests.cmd`、`run_demo.cmd`。界面是逻辑演示，不代表实板效果。
 
-- `simulator\open_ui.cmd`：打开离线图形模拟器；
-- `simulator\run_demo.cmd`：运行综合时间线；
-- `simulator\run_tests.cmd`：运行全部测试。
+## 固件与硬件
 
-## 仓库结构
+- [NUCLEO 固件说明](firmware/README.md)：构建、依赖版本和已知实验参数。
+- [自制 PCB 诊断说明](firmware/pcb2_55/README.md)：源码用途、构建方式与脚本执行效果。
+- [PCB2_55 当前归档入口](hardware/pcb2_55/README.md)：原版完整交付与单独的丝印修订副本。
+- [历史硬件说明](hardware/history/README.md)：F103 草稿、PCB2_54 与早期检查报告。
 
-```text
-simulator/                 已验证的电脑端控制逻辑与测试
-firmware/                  F411RE控制核心、Keil工程、构建脚本与引脚合同
-docs/requirements.md      功能需求与行为规则
-docs/architecture.md      软件结构、数据流和状态机
-docs/hardware-plan.md     STM32 测试版硬件计划
-docs/test-report.md       当前软件测试证据与硬件待测项
-docs/roadmap.md           从需求到实物与答辩材料的完整流程
-```
+**NUCLEO 与 PCB2_55 的 PWM、雷达串口和编码器引脚不同。识别板型后，必须按引脚号、引脚名和网络核对，不能直接互刷固件或照搬接线。**
 
-## 进一步阅读
+## 资料与许可
 
-- [功能需求](docs/requirements.md)
-- [软件架构](docs/architecture.md)
-- [硬件计划](docs/hardware-plan.md)
-- [测试报告](docs/test-report.md)
-- [项目路线图](docs/roadmap.md)
-- [固件工作区](firmware/README.md)
-- [V1接线计划](docs/wiring-v1.md)
-- [硬件到货验收单](docs/arrival-checklist.md)
+仓库收录台灯相关源码、设计原件、选定制造数据、技术文档和调试证据。个人简历、学校签字文书、网络配置备份、其他项目、完整 Flash/RAM 备份和第三方完整参考工程保留在本地，不放入公开仓库。
 
-## 验证边界
-
-本仓库当前证明的是需求建模、状态机设计、非阻塞时间逻辑、异常处理和自动化测试能力。它还不能证明 STM32 外设驱动、传感器精度、LED 电气安全、实物照度效果、PCB 正确性或整机稳定性。这些内容会在完成实测后按证据逐步加入。
-
-## License
-
-本仓库中原创的模拟器代码和文档采用 [MIT License](LICENSE)。未确认授权的参考项目和第三方资料不上传。
+原创代码与文档沿用 [MIT License](LICENSE)。ST 模板保留其 [许可](firmware/STM32F411RE/LICENSE-ST.md)；器件库、第三方资料及其商标由各自权利人持有，不因归档而自动改为 MIT。硬件资料是过程归档，现有故障与未验收项见交接文档。

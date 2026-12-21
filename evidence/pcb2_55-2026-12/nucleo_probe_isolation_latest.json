@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-01 21:42:35",
+  "target_setup": "User confirmed CN2 restored, external PCB disconnected; Nucleo onboard MCU only",
+  "operation": "read-only identification; no flash, erase, reset or halt requested",
+  "probe_version": "V2J46M32",
+  "probe_reported_voltage_V": 3.2358839050131922,
+  "cpuid": "0x410fc241",
+  "device_id": "0x10006431",
+  "flash_kb": 512,
+  "unique_id_words": [
+    "0x570028",
+    "0x33305103",
+    "0x30383430"
+  ],
+  "flash_first_16_bytes": "e0060020ad010008c125000821200008",
+  "core_state": "State.RUNNING",
+  "identification_success": true
+}

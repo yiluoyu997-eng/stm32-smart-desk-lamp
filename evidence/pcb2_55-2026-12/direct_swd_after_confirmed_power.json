@@ -1,0 +1,13 @@
+{
+  "user_measurement": "PCB 3V3 and 5V rails normal per user; probe voltage is not a gate in this test.",
+  "attempts": [
+    {
+      "frequency": 100000,
+      "error": "Error: Target not detected. Check connection to target. Potentially reduce debug clock."
+    },
+    {
+      "frequency": 50000,
+      "error": "ProbeError: Selected SWD frequency is too low"
+    }
+  ]
+}

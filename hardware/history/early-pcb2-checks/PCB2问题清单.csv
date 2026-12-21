@@ -1,0 +1,55 @@
+"Category","Issue","Object1","Object2","Net","Layer"
+"Clearance Error","SMD Pad to SMD Pad","($1N26): C7_2","(3V3): C13_1",,"Top Layer"
+"Clearance Error","SMD Pad to SMD Pad","(BUCK_5V): C21_1","(GND): C20_2",,"Top Layer"
+"Clearance Error","SMD Pad to SMD Pad","(VIN_FUSED): F1_2","(LED_12V): D1_1",,"Top Layer"
+"Clearance Error","SMD Pad to SMD Pad","(BUCK_LX_5V): L3_1","(GND): C19_2",,"Top Layer"
+"Clearance Error","SMD Pad to SMD Pad","(BUCK_5V): L3_2","(LED_12V): C19_1",,"Top Layer"
+"Clearance Error","SMD Pad to SMD Pad","(USB_RAW): USB1_B9","(GND): R13_1",,"Top Layer"
+"Clearance Error","SMD Pad to SMD Pad","($1N54): USB1_A5","(GND): R13_1",,"Top Layer"
+"Clearance Error","SMD Pad to SMD Pad","($1N54): USB1_A5","(GATE_WW): R13_2",,"Top Layer"
+"Clearance Error","SMD Pad to SMD Pad","($1N53): USB1_B5","(GATE_WW): R13_2",,"Top Layer"
+"Clearance Error","SMD Pad to TH Pad","(BOOT0): R1_1","(3V3): H4_1",,"Top Layer"
+"Clearance Error","SMD Pad to TH Pad","(GND): R1_2","(3V3): H4_1",,"Top Layer"
+"Clearance Error","SMD Pad to TH Pad",": e2","(LED_12V): H11_1",,"Top Layer"
+"Clearance Error","SMD Pad to TH Pad",": e2","(LED_CW_NEG): H11_2",,"Top Layer"
+"Clearance Error","SMD Pad to TH Pad",": e0","(VIN_12V): H12_1",,"Top Layer"
+"Clearance Error","SMD Pad to TH Pad",": e0","(GND): H12_2",,"Top Layer"
+"Clearance Error","SMD Pad to TH Pad","(USB_RAW): C11_1","(GND): USB1_2",,"Top Layer"
+"Clearance Error","Hole to SMD Pad","(BOOT0): R1_1","(3V3): H4_1",,"Top Layer"
+"Clearance Error","Hole to SMD Pad","(GND): R1_2","(3V3): H4_1",,"Top Layer"
+"Clearance Error","Hole to SMD Pad",": e2","(LED_12V): H11_1",,"Top Layer"
+"Clearance Error","Hole to SMD Pad",": e2","(LED_CW_NEG): H11_2",,"Top Layer"
+"Clearance Error","Hole to SMD Pad",": e0","(VIN_12V): H12_1",,"Top Layer"
+"Clearance Error","Hole to SMD Pad",": e0","(GND): H12_2",,"Top Layer"
+"Clearance Error","TH Pad to TH Pad","(3V3): H1_1","(I2C_SDA): H6_4",,"Top Layer"
+"Clearance Error","Hole to Hole","(3V3): H1_1","(I2C_SDA): H6_4",,"Multi-Layer"
+"Clearance Error","Hole to TH Pad","(3V3): H1_1","(I2C_SDA): H6_4",,"Top Layer"
+"Clearance Error","Hole to TH Pad","(3V3): H1_1","(I2C_SDA): H6_4",,"Top Layer"
+"Connection Error","3V3","(3V3): U2_1",,"3V3",
+"Connection Error","3V3","(3V3): U2_13",,"3V3",
+"Connection Error","3V3","(3V3): H6_1",,"3V3",
+"Connection Error","3V3","(3V3): H1_1",,"3V3",
+"Connection Error","3V3","(3V3): U2_32",,"3V3",
+"Connection Error","3V3","(3V3): H4_1",,"3V3",
+"Connection Error","3V3","(3V3): H7_1",,"3V3",
+"Connection Error","LED_12V","(LED_12V): D1_1",,"LED_12V",
+"Connection Error","LED_12V","(LED_12V): C19_1",,"LED_12V",
+"Connection Error","USB_RAW","(USB_RAW): USB1_B9",,"USB_RAW",
+"Connection Error","USB_RAW","(USB_RAW): USB1_A9",,"USB_RAW",
+"Connection Error","GATE_WW","(GATE_WW): Q2_1",,"GATE_WW",
+"Connection Error","GATE_WW","(GATE_WW): R13_2",,"GATE_WW",
+"Connection Error","GND","(GND): USB1_B12",,"GND",
+"Connection Error","GND","(GND): R13_1",,"GND",
+"Connection Error","GND","(GND): R1_2",,"GND",
+"Connection Error","GND","(GND): H4_2",,"GND",
+"Connection Error","I2C_SDA","(I2C_SDA): H5_4",,"I2C_SDA",
+"Connection Error","I2C_SDA","(I2C_SDA): H6_4",,"I2C_SDA",
+"Connection Error","I2C_SDA","(I2C_SDA): R7_2",,"I2C_SDA",
+"Connection Error","$1N26","($1N26): C7_2",,"$1N26",
+"Connection Error","$1N26","($1N26): U2_30",,"$1N26",
+"Connection Error","VIN_FUSED","(VIN_FUSED): F1_2",,"VIN_FUSED",
+"Connection Error","VIN_FUSED","(VIN_FUSED): D1_2",,"VIN_FUSED",
+"Connection Error","BOOT0","(BOOT0): U2_60",,"BOOT0",
+"Connection Error","BOOT0","(BOOT0): R1_1",,"BOOT0",
+"Connection Error","$1N53","($1N53): USB1_B5",,"$1N53",
+"Connection Error","$1N53","($1N53): R2_1",,"$1N53",

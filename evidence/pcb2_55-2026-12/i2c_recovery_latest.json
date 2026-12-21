@@ -1,0 +1,74 @@
+{
+  "time": "2026-12-02 21:18:00",
+  "operation": "open-drain I2C clock recovery, restore GPIO/I2C configuration; no flash write",
+  "before": {
+    "scl": 1,
+    "sda": 0
+  },
+  "released_gpio": {
+    "scl": 1,
+    "sda": 0
+  },
+  "clock_samples": [
+    {
+      "scl": 1,
+      "sda": 0
+    },
+    {
+      "scl": 1,
+      "sda": 0
+    },
+    {
+      "scl": 1,
+      "sda": 0
+    },
+    {
+      "scl": 1,
+      "sda": 0
+    },
+    {
+      "scl": 1,
+      "sda": 0
+    },
+    {
+      "scl": 1,
+      "sda": 0
+    },
+    {
+      "scl": 1,
+      "sda": 0
+    },
+    {
+      "scl": 1,
+      "sda": 0
+    },
+    {
+      "scl": 1,
+      "sda": 0
+    }
+  ],
+  "after_stop": {
+    "scl": 1,
+    "sda": 0
+  },
+  "application_snapshots": [
+    {
+      "magic": "0x55334f4c",
+      "ms": 102185,
+      "bus_pins": 1,
+      "address": 0,
+      "ready": 0,
+      "frames": 0,
+      "error": 3
+    },
+    {
+      "magic": "0x55334f4c",
+      "ms": 104202,
+      "bus_pins": 1,
+      "address": 0,
+      "ready": 0,
+      "frames": 0,
+      "error": 3
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "time": "2026-12-02 21:20:23",
+  "operation": "OLED and other modules disconnected by user; compare PB8/PB9 weak pulls while input; restore settings",
+  "initial": {
+    "SCL": 1,
+    "SDA": 0
+  },
+  "no_pull": [
+    {
+      "SCL": 1,
+      "SDA": 0
+    },
+    {
+      "SCL": 1,
+      "SDA": 0
+    },
+    {
+      "SCL": 1,
+      "SDA": 0
+    }
+  ],
+  "weak_pull_up": [
+    {
+      "SCL": 1,
+      "SDA": 0
+    },
+    {
+      "SCL": 1,
+      "SDA": 0
+    },
+    {
+      "SCL": 1,
+      "SDA": 0
+    }
+  ],
+  "weak_pull_down": [
+    {
+      "SCL": 1,
+      "SDA": 0
+    },
+    {
+      "SCL": 1,
+      "SDA": 0
+    },
+    {
+      "SCL": 1,
+      "SDA": 0
+    }
+  ],
+  "restored": true
+}

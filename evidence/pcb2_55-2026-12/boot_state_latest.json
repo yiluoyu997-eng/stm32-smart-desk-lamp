@@ -1,0 +1,54 @@
+{
+  "time": "2026-12-02 19:41:18",
+  "operation": "inspect boot mapping and registers, briefly halt then restore running state; no flash writes",
+  "initial_state": "State.RUNNING",
+  "vectors_alias": [
+    536882776,
+    536822355,
+    536822367,
+    536822367,
+    536822367,
+    536822367,
+    536822367,
+    536822367
+  ],
+  "vectors_flash": [
+    537001984,
+    134217821,
+    134217793,
+    134217793,
+    134217793,
+    134217793,
+    134217793,
+    0
+  ],
+  "vectors_rom": [
+    536882776,
+    536822355,
+    536822367,
+    536822367,
+    536822367,
+    536822367,
+    536822367,
+    536822367
+  ],
+  "registers": {
+    "VTOR": "0x1fff0000",
+    "CFSR": "0x0",
+    "HFSR": "0x0",
+    "RCC_CR": "0x3008283",
+    "RCC_CFGR": "0x80a",
+    "RCC_CSR": "0xe000000",
+    "SYSCFG_MEMRMP": "0x0"
+  },
+  "halted_state": "State.HALTED",
+  "core_registers": {
+    "pc": "0x1fff149c",
+    "lr": "0x1fff2231",
+    "sp": "0x20002e30",
+    "msp": "0x20002e30",
+    "psp": "0x0",
+    "xpsr": "0x1000000"
+  },
+  "state_restored": "State.RUNNING"
+}

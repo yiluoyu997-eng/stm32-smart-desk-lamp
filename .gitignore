@@ -57,3 +57,14 @@ PickAndPlace_*/
 
 # Internal planning records
 docs/superpowers/
+
+# Project archive: only selected technical files inside curated hardware folders.
+!hardware/**/*.pdf
+!hardware/**/PCB2_*-Gerber*.zip
+!hardware/pcb2_55/supplied-bom/*.xlsx
+
+# Compiler products and local device backups.
+*.axf
+*.elf
+*.bin
+*.map

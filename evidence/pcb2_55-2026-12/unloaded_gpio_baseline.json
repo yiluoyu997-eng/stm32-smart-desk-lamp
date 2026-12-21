@@ -1,0 +1,10 @@
+{
+  "gpio_b_mode": "0x280",
+  "gpio_c_mode": "0x0",
+  "gpio_b_pupd": "0x100",
+  "gpio_c_pupd": "0x0",
+  "PB8_SCL_logic": 1,
+  "PB9_SDA_logic": 1,
+  "PC8_CW_logic": 0,
+  "PC9_WW_logic": 0
+}

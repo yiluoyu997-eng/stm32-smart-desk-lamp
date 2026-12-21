@@ -1,0 +1,29 @@
+{
+  "board": "PCB2_55",
+  "date": "2026-12-02",
+  "status": "Smoke report explicitly retracted by user: previous observation was mistaken and there was never any smoke. Resume diagnostic work with ordinary power checks; audible noise and resistance observations remain unclassified.",
+  "user_correction": "2026-12-02: User selected: previously mistaken, actually never smoked.",
+  "user_reports": [
+    "Persistent audible board noise before incident",
+    "RETRACTED: Smoke immediately on inserting Type-C during USB power-mode check",
+    "RETRACTED: User located smoke at Type-C; later explicitly clarified there had never been any smoke",
+    "No visible burn marks reported",
+    "C11 resistance starts near 7 megaohms and rises in one polarity; near 1 megaohm and rises in the other",
+    "3V3-to-GND resistance reported as 31 ohms; persistence, reverse-polarity result and complete isolation not yet confirmed"
+  ],
+  "computer_check": {
+    "stlink_usb_enumerated": true,
+    "serial": "066BFF485282494867103619",
+    "vcp": "COM9",
+    "target_swd_commands_sent_after_smoke": false,
+    "current_pcb55_target_connection_confirmed": false
+  },
+  "static_check": {
+    "report": "design_review_20261202.json",
+    "scope": "Released files only; does not verify assembled board or locate physical fault",
+    "schematic_pcb_cam_connectivity_consistent": true,
+    "components": 66,
+    "pin_records": 250
+  },
+  "next": "Continue user-authorized target/OLED/sensor diagnostics. Do not repeat the earlier smoke claim as fact. Confirm rail measurements and investigate audible noise separately; 31-ohm measurement alone does not establish damage."
+}

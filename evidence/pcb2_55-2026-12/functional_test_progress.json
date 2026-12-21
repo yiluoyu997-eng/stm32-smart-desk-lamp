@@ -1,0 +1,39 @@
+{
+  "board": "PCB2_55",
+  "updated_date": "2026-12-02",
+  "scope": "Functional circuit acceptance; not individual component parameter certification",
+  "confirmed": {
+    "target_uid_words": ["0x23004d", "0x34375117", "0x34363836"],
+    "swd_identity_and_flash_read": true,
+    "existing_oled_firmware_hash_verified": true,
+    "application_hsi_execution_under_debugger_launch": true,
+    "oled_i2c_address": "0x3C",
+    "oled_continuous_transfers_no_error": true,
+    "oled_visible_output_user_confirmation": "ok",
+    "vcap_voltage_V_user_measurement": 1.254
+  },
+  "unresolved": {
+    "latest_minimal_setup_20261202_2118": "User completed OLED-only setup, H13 1-2 and 12 V. Known Flash diagnostic launched successfully; heartbeat advances and fault=0. OLED currently gives no ACK at 0x3C/0x3D. PB8 SCL reads high; PB9 SDA low, including with I2C disabled and GPIO open drain released. Nine clock pulses plus STOP did not release SDA. Next physical isolation: power off both boards, unplug all four OLED wires, restore power, then compare bare-board SDA reading. Previous OLED successful test remains historical and does not establish current connection.",
+    "current_sensor_scan_20261202_evening": "User retracted smoke report: actual board never smoked. User confirmed H13 1-2 and 12 V supply. External PCB UID and approximately 3.24 V reference read successfully, but debug memory/core reads and RAM writes are intermittent. RAM address scan was built, but no valid heartbeat or ACK bitmap was obtained. Do not infer any missing sensor or current OLED failure. Last RAM attempt stopped during a write; recovery software-reset command was attempted but final core state could not be verified. Next step: power cycle a minimal OLED-only setup, disconnecting other external modules while unpowered.",
+    "automatic_application_boot": "Previous resets execute system ROM; debugger launch succeeds. R1 both ends reportedly near 0 V. Actual chip BOOT0 continuity and reset-time voltage not verified.",
+    "audible_board_noise": "User reports persistent sound. Source, temperature, current, supply-mode dependence and electrical significance unknown.",
+    "hse": "Installed oscillator substitution previously found incompatible; removal/replacement and HSE operation not confirmed. Use HSI for diagnostics."
+  },
+  "sequence": [
+    {"test": "Power rails and audible-noise isolation", "status": "next", "first_configuration": "12 V and LED disconnected; single H13 jumper on 2-3; USB powers PCB; OLED only external load; no hot jumper changes"},
+    {"test": "Reset and automatic boot", "status": "unresolved"},
+    {"test": "BH1750 illuminance through H2", "status": "not_verified_on_PCB55"},
+    {"test": "SHT30 temperature/humidity", "status": "not_verified_on_PCB55", "note": "H5/H6 share 3V3 I2C; assign module against actual cable labels before wiring"},
+    {"test": "DS3231 time and H10 alarm interrupt", "status": "not_verified_on_PCB55"},
+    {"test": "Encoder H7 PA0/PA1/PB0", "status": "not_verified_on_PCB55"},
+    {"test": "LD2410 H8 supply/OUT and H9 USART2", "status": "not_verified_on_PCB55"},
+    {"test": "ESP32-C3 H4 USART6 and subsequent LAN connection", "status": "not_verified_on_PCB55"},
+    {"test": "Cold/warm MOSFET and LED H11", "status": "not_verified_on_PCB55", "requires": "12 V power-stage checks completed"},
+    {"test": "Integrated operation, restart, full-load input current and temperature", "status": "not_verified_on_PCB55"}
+  ],
+  "limits": [
+    "No oscilloscope evidence for ripple, switching waveform, clock startup or USB signal integrity.",
+    "Peripheral functional passes do not settle audible-noise or startup faults.",
+    "No cold-boot success is inferred from debugger launch."
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "time": "2026-12-02 21:01:56",
+  "operation": "read-only target identity and firmware comparison",
+  "error": "DebugError: No cores were discovered!"
+}

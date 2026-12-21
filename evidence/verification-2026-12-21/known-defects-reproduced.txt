@@ -1,0 +1,2 @@
+alarm_start_zero: 10.0 expected=60
+manual_restore: manual 10.0 expected=40

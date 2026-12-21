@@ -1,0 +1,7 @@
+PASS: PWM setup is called during startup
+PASS: Both channels use 1 kHz timer settings
+PASS: PWM starts at zero duty before output is enabled
+PASS: Warm and cool channels are independently controllable
+PASS: The OFF command is supported
+PASS: Duty input is clamped to a safe 0-100 range
+PASS: Keil build log parser rejects summaries containing nonzero errors

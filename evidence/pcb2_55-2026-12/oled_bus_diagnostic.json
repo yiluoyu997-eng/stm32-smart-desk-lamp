@@ -1,0 +1,17 @@
+{
+  "before": {
+    "SCL": 1,
+    "SDA": 0,
+    "ODR": "0x280"
+  },
+  "released": {
+    "SCL": 1,
+    "SDA": 0,
+    "ODR": "0x380"
+  },
+  "after_recovery": {
+    "SCL": 1,
+    "SDA": 0,
+    "ODR": "0x380"
+  }
+}
